@@ -116,7 +116,8 @@
     "city": "Piedmont",
     "address": null,
     "aliases": [
-      "a House, Piedmont"
+      "a House, Piedmont",
+      "a House, Oakland"
     ]
   },
   {
@@ -760,7 +761,8 @@
       "Gilman Brewing Co., 912 Gilman Street, Berkeley",
       "Gilman Brewing Co., 912 Gilman Street",
       "Gilman Brewing, 912 Gilman Street, Berkeley",
-      "Gilman Brewery Company, 912 Gilman Street, Berkeley"
+      "Gilman Brewery Company, 912 Gilman Street, Berkeley",
+      "Gilman Brewery, 912 Gilman Street, Berkeley"
     ]
   },
   {
@@ -949,7 +951,8 @@
     "aliases": [
       "Ivy Room, Albany",
       "Ivy Room, Albanu",
-      "Ivy Room, S.F."
+      "Ivy Room, S.F.",
+      "Ivy Roomm, Albany"
     ]
   },
   {
@@ -1936,7 +1939,8 @@
     "city": "San Francisco",
     "address": null,
     "aliases": [
-      "Thrillhouse Records, S.F."
+      "Thrillhouse Records, S.F.",
+      "Thrillhouse Recorrds, S.F."
     ]
   },
   {

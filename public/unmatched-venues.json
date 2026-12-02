@@ -5,8 +5,8 @@
     "city": null,
     "address": "1 Old Rancheria Road",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 5
+    "seen": "2026-12-02",
+    "count": 7
   },
   {
     "scrapedName": "Mabuhauy Gardens, S.F.",
@@ -32,8 +32,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 3
+    "seen": "2026-12-02",
+    "count": 7
   },
   {
     "scrapedName": "Boom Boom Room, S.F.",
@@ -59,8 +59,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 2
+    "seen": "2026-12-02",
+    "count": 4
   },
   {
     "scrapedName": "Fox Theater, 2215 Broadwa, Redwood City",
@@ -68,8 +68,8 @@
     "city": null,
     "address": "2215 Broadwa",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 1
+    "seen": "2026-12-02",
+    "count": 3
   },
   {
     "scrapedName": "Odd Fellows Hall, 342 Georgia Street, Vallejo",
@@ -77,8 +77,8 @@
     "city": "Vallejo",
     "address": "342 Georgia Street",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 1
+    "seen": "2026-12-02",
+    "count": 4
   },
   {
     "scrapedName": "Ivy Room, Albanyu",
@@ -86,8 +86,8 @@
     "city": null,
     "address": null,
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 4
+    "seen": "2026-12-02",
+    "count": 6
   },
   {
     "scrapedName": "9 Lives, Oakland",
@@ -104,8 +104,8 @@
     "city": "Oakland",
     "address": "2323 Broadway",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 1
+    "seen": "2026-12-02",
+    "count": 2
   },
   {
     "scrapedName": "California Ballroom, 1736 Franklin St., Oakland",
@@ -113,8 +113,8 @@
     "city": "Oakland",
     "address": "1736 Franklin St.",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 2
+    "seen": "2026-12-02",
+    "count": 5
   },
   {
     "scrapedName": "Ritz, San Josea",
@@ -122,7 +122,124 @@
     "city": null,
     "address": null,
     "extra": "",
-    "seen": "2026-11-01",
+    "seen": "2026-12-02",
+    "count": 3
+  },
+  {
+    "scrapedName": "276 Golden Gate Avenue, S.F.",
+    "venueName": "276 Golden Gate Avenue",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Sakura, 336 12th Street, Oakland",
+    "venueName": "Sakura, 336 12th Street",
+    "city": "Oakland",
+    "address": "336 12th Street",
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Back Water Arts, 681 Quinn Ave., San Jose",
+    "venueName": "Back Water Arts, 681 Quinn Ave.",
+    "city": "San Jose",
+    "address": "681 Quinn Ave.",
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 2
+  },
+  {
+    "scrapedName": "Taraval Castle, S.F.",
+    "venueName": "Taraval Castle",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "5861 San Pablo Ave, Oakland",
+    "venueName": "5861 San Pablo Ave",
+    "city": "Oakland",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "the",
+    "venueName": "the",
+    "city": null,
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Pavement, S.F.",
+    "venueName": "Pavement",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "a House, 1042 Van Burren Street, Fairfield",
+    "venueName": "a House, 1042 Van Burren Street",
+    "city": "Fairfield",
+    "address": "1042 Van Burren Street",
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 3
+  },
+  {
+    "scrapedName": "111 Minna Gallery, 111 Minna, S.F.",
+    "venueName": "111 Minna Gallery, 111 Minna",
+    "city": "San Francisco",
+    "address": "111 Minna",
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Pier 48, S.F.",
+    "venueName": "Pier 48",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Cow Palace, Daly City",
+    "venueName": "Cow Palace, Daly City",
+    "city": null,
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "Kuumbwa, Santa Cruz",
+    "venueName": "Kuumbwa",
+    "city": "Santa Cruz",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
+    "count": 1
+  },
+  {
+    "scrapedName": "49's Stadium, Santa Clara",
+    "venueName": "49's Stadium",
+    "city": "Santa Clara",
+    "address": null,
+    "extra": "",
+    "seen": "2026-12-02",
     "count": 1
   }
 ]
