@@ -77,12 +77,17 @@ export function generateSeoPages(outputDir: string): void {
   // pages live in separate directories (`dist/venue/<slug>/` vs
   // `dist/artist/<slug>/`), so a venue slug "foo" and an artist slug "foo"
   // are not actually in conflict. A shared set would silently drop pages.
-  // `written` tracks only the entities we successfully rendered — sitemap
-  // must omit skipped ones.
+  // Each `written*` set tracks only the entities we successfully rendered.
+  // Sitemap and hub pages must omit skipped ones. Keep them separate: slugs
+  // from different namespaces can collide (e.g. a venue and an artist named
+  // "The Independent"), and a shared set would leak a nonexistent URL into
+  // the sitemap.
   const claimedVenueSlugs = new Set<string>();
   const claimedArtistSlugs = new Set<string>();
   const claimedCitySlugs = new Set<string>();
-  const written = new Set<string>();
+  const writtenVenueSlugs = new Set<string>();
+  const writtenArtistSlugs = new Set<string>();
+  const writtenCitySlugs = new Set<string>();
   const skip = (
     claimed: Set<string>,
     type: string,
@@ -119,7 +124,7 @@ export function generateSeoPages(outputDir: string): void {
     const dir = join(outputDir, "venue", v.slug);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html);
-    written.add(v.slug);
+    writtenVenueSlugs.add(v.slug);
     venueCount++;
   }
 
@@ -149,7 +154,7 @@ export function generateSeoPages(outputDir: string): void {
     const dir = join(outputDir, "artist", a.slug);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html);
-    written.add(a.slug);
+    writtenArtistSlugs.add(a.slug);
     artistCount++;
   }
 
@@ -177,24 +182,24 @@ export function generateSeoPages(outputDir: string): void {
     const dir = join(outputDir, "city", c.slug);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, "index.html"), html);
-    written.add(c.slug);
+    writtenCitySlugs.add(c.slug);
     cityCount++;
   }
 
   const sitemapEntries: SitemapEntry[] = [
-    ...venues.filter((v) => written.has(v.slug)).map((v) => ({
+    ...venues.filter((v) => writtenVenueSlugs.has(v.slug)).map((v) => ({
       path: `/venue/${v.slug}/`,
       lastmod: data.updated,
       priority: SITEMAP_PRIORITIES.venue,
       changefreq: SITEMAP_CHANGEFREQ,
     })),
-    ...artists.filter((a) => written.has(a.slug)).map((a) => ({
+    ...artists.filter((a) => writtenArtistSlugs.has(a.slug)).map((a) => ({
       path: `/artist/${a.slug}/`,
       lastmod: data.updated,
       priority: SITEMAP_PRIORITIES.artist,
       changefreq: SITEMAP_CHANGEFREQ,
     })),
-    ...cities.filter((c) => written.has(c.slug)).map((c) => ({
+    ...cities.filter((c) => writtenCitySlugs.has(c.slug)).map((c) => ({
       path: `/city/${c.slug}/`,
       lastmod: data.updated,
       priority: SITEMAP_PRIORITIES.city,
@@ -217,7 +222,7 @@ export function generateSeoPages(outputDir: string): void {
     title: "All Venues",
     slug: "venue",
     description: `Browse all ${venueCount} Bay Area music venues on Bay Noise. Find upcoming live shows by venue, with dates, artists, and tickets.`,
-    entries: [...written].filter((s) => venueBySlug.has(s)).map((s) => {
+    entries: [...writtenVenueSlugs].filter((s) => venueBySlug.has(s)).map((s) => {
       const v = venueBySlug.get(s)!;
       return { name: v.name, slug: v.slug, subtitle: v.city ?? undefined };
     }),
@@ -230,7 +235,7 @@ export function generateSeoPages(outputDir: string): void {
     title: "All Artists",
     slug: "artist",
     description: `Browse all ${artistCount} Bay Area artists on Bay Noise. Find upcoming live shows by artist, with dates, venues, and tickets.`,
-    entries: [...written].filter((s) => artistBySlug.has(s)).map((s) => {
+    entries: [...writtenArtistSlugs].filter((s) => artistBySlug.has(s)).map((s) => {
       const a = artistBySlug.get(s)!;
       return { name: a.name, slug: a.slug, subtitle: a.genres[0] };
     }),
@@ -243,7 +248,7 @@ export function generateSeoPages(outputDir: string): void {
     title: "All Cities",
     slug: "city",
     description: `Browse all ${cityCount} Bay Area cities with upcoming live music on Bay Noise. Find shows by city, with dates, venues, and artists.`,
-    entries: [...written].filter((s) => cityBySlug.has(s)).map((s) => {
+    entries: [...writtenCitySlugs].filter((s) => cityBySlug.has(s)).map((s) => {
       const c = cityBySlug.get(s)!;
       return { name: c.name, slug: c.slug };
     }),

@@ -183,31 +183,31 @@ describe("orchestrator pipeline (real data)", () => {
     expect(xml).toContain("</urlset>");
   });
 
-  it("no slug collisions in orchestrator output", () => {
-    const outputDir = mkdtempSync(join(tmpdir(), "seo-collision-"));
-    try {
-      generateSeoPages(outputDir);
-      const slugs = new Set<string>();
-      const collisions: string[] = [];
-      const check = (parent: string, slug: string) => {
-        if (slugs.has(slug)) {
-          collisions.push(`slug "${slug}" appears under multiple parents (saw ${parent})`);
-        } else {
-          slugs.add(slug);
-        }
-      };
-      for (const type of ["venue", "artist", "city"] as const) {
-        const dir = join(outputDir, type);
-        if (!existsSync(dir)) continue;
-        for (const entry of readdirSync(dir)) {
-          if (entry === "index.html") continue;
-          check(type, entry);
-        }
-      }
-      expect(collisions).toEqual([]);
-    } finally {
-      rmSync(outputDir, { recursive: true, force: true });
+  it("has no duplicate slugs within each namespace", () => {
+    const { data, knownVenues, artistCache } = loadFixtureData();
+    const { venues, artists, cities } = extractEntities(data, knownVenues, artistCache);
+
+    // Venue, artist, and city pages live in separate directories, so the same
+    // slug may legitimately exist in more than one namespace. Duplicates
+    // within one namespace would still silently drop a page.
+    for (const entities of [venues, artists, cities]) {
+      const slugs = entities.map((e) => e.slug);
+      expect(new Set(slugs).size).toBe(slugs.length);
     }
+  });
+});
+
+describe("Cloudflare Pages routing", () => {
+  it("ships a top-level 404.html so missing paths are not soft-404s", () => {
+    // Cloudflare Pages treats a project with no top-level 404.html as an SPA
+    // and returns 200 + index.html for every unknown path. That creates the
+    // "Duplicate without user-selected canonical" flood in Search Console.
+    expect(existsSync("public/404.html")).toBe(true);
+  });
+
+  it("gives the SPA home page an absolute canonical URL", () => {
+    const html = readFileSync("index.html", "utf-8");
+    expect(html).toContain('<link rel="canonical" href="https://shows.wtf/" />');
   });
 });
 

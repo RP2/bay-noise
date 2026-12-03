@@ -25,6 +25,10 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ["**/*.{js,css,html,json,svg,png}"],
+        // The app has no client-side routes. Only the root may fall back to the
+        // cached shell; every other path must reach the network so Cloudflare
+        // Pages can return a real 404 instead of a soft-404 copy of the homepage.
+        navigateFallbackAllowlist: [/^\/$/],
         navigateFallbackDenylist: [/^\/\.well-known\//, /^\/robots\.txt$/, /^\/sitemap\.xml$/, /^\/venue\//, /^\/artist\//, /^\/city\//],
         runtimeCaching: [
           {

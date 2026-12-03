@@ -276,6 +276,63 @@ describe("extractEntities — artist grouping", () => {
     expect(jt!.shows).toHaveLength(2);
   });
 
+  it("merges variants that slugify to the same slug", () => {
+    const data = makeData([
+      {
+        date: "2026-09-10",
+        day: "Thu Sep 10",
+        venues: [
+          {
+            name: VENUE_BOTH,
+            city: "San Francisco",
+            address: null,
+            artists: [{ name: "AC/DC" }],
+          },
+        ],
+      },
+      {
+        date: "2026-09-11",
+        day: "Fri Sep 11",
+        venues: [
+          {
+            name: VENUE_GILMAN,
+            city: "Berkeley",
+            address: null,
+            artists: [{ name: "AC-DC" }],
+          },
+        ],
+      },
+    ]);
+
+    const { artists } = extractEntities(data, KNOWN_VENUES, {});
+    const matches = artists.filter((a) => a.slug === "ac-dc");
+
+    expect(matches).toHaveLength(1);
+    expect(matches[0].shows).toHaveLength(2);
+  });
+
+  it("removes every spelling variant of the subject from the bill", () => {
+    const data = makeData([
+      {
+        date: "2026-09-10",
+        day: "Thu Sep 10",
+        venues: [
+          {
+            name: VENUE_BOTH,
+            city: "San Francisco",
+            address: null,
+            artists: [{ name: "AC/DC" }, { name: "AC-DC" }, { name: "Opener" }],
+          },
+        ],
+      },
+    ]);
+
+    const { artists } = extractEntities(data, KNOWN_VENUES, {});
+    const acdc = artists.find((a) => a.slug === "ac-dc")!;
+
+    expect(acdc.shows[0].artists.map((a) => a.name)).toEqual(["Opener"]);
+  });
+
   it("uses the artist-cache name as canonical when present", () => {
     const data = makeData([
       {
@@ -302,6 +359,32 @@ describe("extractEntities — artist grouping", () => {
     expect(artists[0].name).toBe("J.T.");
     expect(artists[0].slug).toBe("j-t");
     expect(artists[0].spotifyUrl).toBe("https://example.com/jt");
+  });
+
+  it("links venue and city pages to the canonical artist slug", () => {
+    const data = makeData([
+      {
+        date: "2026-09-10",
+        day: "Thu Sep 10",
+        venues: [
+          {
+            name: VENUE_BOTH,
+            city: "San Francisco",
+            address: null,
+            artists: [{ name: "jt" }],
+          },
+        ],
+      },
+    ]);
+
+    const cache: Record<string, ArtistCacheEntry> = {
+      jt: { name: "J.T." },
+    };
+
+    const { venues, cities } = extractEntities(data, KNOWN_VENUES, cache);
+
+    expect(venues[0].shows[0].artists[0].slug).toBe("j-t");
+    expect(cities[0].shows[0].artists[0].slug).toBe("j-t");
   });
 
   it("uses alphabetical-first variant when no cache entry exists", () => {

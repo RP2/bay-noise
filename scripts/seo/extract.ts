@@ -116,17 +116,28 @@ export function extractEntities(
     }
   }
 
-  const resolvedVenues = buildVenueEntities(upcomingDays, aliasToVenue);
-  const resolvedArtists = buildArtistEntities(
+  // Resolve artists first so venue and city pages can link to the canonical
+  // artist slug. Without this, a bill listing "JT" would link to /artist/jt/
+  // while the generated page lives at /artist/j-t/ (or vice versa).
+  const artistResult = buildArtistEntities(
     upcomingDays,
     aliasToVenue,
     artistCache,
   );
-  const resolvedCities = buildCityEntities(upcomingDays, aliasToVenue);
+  const resolvedVenues = buildVenueEntities(
+    upcomingDays,
+    aliasToVenue,
+    artistResult.nameToSlug,
+  );
+  const resolvedCities = buildCityEntities(
+    upcomingDays,
+    aliasToVenue,
+    artistResult.nameToSlug,
+  );
 
   return {
     venues: resolvedVenues.sort((a, b) => a.slug.localeCompare(b.slug)),
-    artists: resolvedArtists.sort((a, b) => a.slug.localeCompare(b.slug)),
+    artists: artistResult.artists.sort((a, b) => a.slug.localeCompare(b.slug)),
     cities: resolvedCities.sort((a, b) => a.slug.localeCompare(b.slug)),
   };
 }
@@ -143,6 +154,7 @@ function resolveVenue(
 function buildVenueEntities(
   days: ShowDay[],
   aliasToVenue: Map<string, KnownVenue>,
+  artistSlugMap: Map<string, string>,
 ): VenueEntity[] {
   const byName = new Map<string, { venue: KnownVenue; shows: EntityShow[] }>();
 
@@ -154,7 +166,7 @@ function buildVenueEntities(
         entry = { venue, shows: [] };
         byName.set(venue.name, entry);
       }
-      entry.shows.push(makeShow(day, event, venue));
+      entry.shows.push(makeShow(day, event, venue, artistSlugMap));
     }
   }
 
@@ -179,14 +191,14 @@ function buildArtistEntities(
   days: ShowDay[],
   aliasToVenue: Map<string, KnownVenue>,
   artistCache: Record<string, ArtistCacheEntry>,
-): ArtistEntity[] {
+): { artists: ArtistEntity[]; nameToSlug: Map<string, string> } {
   type Group = {
     variants: Set<string>;
     genres: Set<string>;
     spotifyUrl: string | undefined;
     shows: EntityShow[];
   };
-  const groups = new Map<string, Group>();
+  const rawGroups = new Map<string, Group>();
 
   for (const day of days) {
     for (const event of day.venues) {
@@ -200,7 +212,7 @@ function buildArtistEntities(
         if (seen.has(key)) continue;
         seen.add(key);
 
-        let group = groups.get(key);
+        let group = rawGroups.get(key);
         if (!group) {
           group = {
             variants: new Set([artist.name]),
@@ -208,7 +220,7 @@ function buildArtistEntities(
             spotifyUrl: artist.spotifyUrl,
             shows: [],
           };
-          groups.set(key, group);
+          rawGroups.set(key, group);
         } else {
           group.variants.add(artist.name);
           for (const g of artist.genres) group.genres.add(g);
@@ -219,41 +231,64 @@ function buildArtistEntities(
     }
   }
 
+  // Raw names that differ only by punctuation or whitespace ("P.O.S" vs
+  // "P.O.S.") produce the same slug even though the lowercase keys differ.
+  // Resolve canonical names first, then merge by slug. Without this pass the
+  // orchestrator drops one of the groups and its shows never reach the page.
+  type ResolvedGroup = Group & { canonicalName: string; slug: string };
+  const groups = new Map<string, ResolvedGroup>();
+  for (const [key, group] of rawGroups) {
+    const canonicalName = resolveArtistCanonicalName(key, group, artistCache);
+    const slug = slugify(canonicalName);
+    const existing = groups.get(slug);
+    if (!existing) {
+      groups.set(slug, {
+        variants: new Set(group.variants),
+        genres: new Set(group.genres),
+        spotifyUrl: group.spotifyUrl,
+        shows: [...group.shows],
+        canonicalName,
+        slug,
+      });
+    } else {
+      for (const variant of group.variants) existing.variants.add(variant);
+      for (const genre of group.genres) existing.genres.add(genre);
+      if (!existing.spotifyUrl && group.spotifyUrl) existing.spotifyUrl = group.spotifyUrl;
+      existing.shows.push(...group.shows);
+      // Keep the canonical name deterministic when both groups slugify the same.
+      if (canonicalName.localeCompare(existing.canonicalName) < 0) {
+        existing.canonicalName = canonicalName;
+      }
+    }
+  }
+
   // Build a canonical name→slug lookup so cross-links on artist pages point to
   // the artist's canonical SEO page even when the raw bill uses a variant name.
   const nameToSlug = new Map<string, string>();
-  for (const [key, group] of groups) {
-    const canonicalName = resolveArtistCanonicalName(key, group, artistCache);
-    const slug = slugify(canonicalName);
+  for (const group of groups.values()) {
     for (const variant of group.variants) {
-      nameToSlug.set(variant.toLowerCase(), slug);
+      nameToSlug.set(variant.toLowerCase(), group.slug);
     }
-    nameToSlug.set(canonicalName.toLowerCase(), slug);
+    nameToSlug.set(group.canonicalName.toLowerCase(), group.slug);
   }
 
   const out: ArtistEntity[] = [];
-  for (const [key, group] of groups) {
+  for (const group of groups.values()) {
     if (group.shows.length === 0) continue;
-
-    // NOTE(port): Cache hit → use Spotify-canonical name. Otherwise pick the
-    // alphabetical-first variant so the casing is deterministic across runs.
-    // Cache key uses normalizeForMatching() so punctuation-stripped keys (e.g.
-    // "j t" for "J.T.") hit the same entry that build-data.ts wrote.
-    const cacheEntry = artistCache[normalizeForMatching(key)];
-    const canonicalName = cacheEntry?.name
-      ?? [...group.variants].sort((a, b) => a.localeCompare(b))[0]
-      ?? key;
 
     // NOTE(port): Cache's spotifyUrl wins when present. Otherwise keep the first
     // spotifyUrl we found in any show. If neither, undefined.
+    const cacheEntry = artistCache[normalizeForMatching(group.canonicalName)];
     const spotifyUrl = cacheEntry?.spotifyUrl ?? group.spotifyUrl;
 
     // Artist pages list the OTHER artists on the bill; the page subject is the
-    // <h1>. Use the canonical slug lookup for cross-links.
+    // <h1>. A merged group can contain several spelling variants, so remove
+    // every variant of the subject, not just one key.
+    const subjectNames = new Set([...group.variants].map((v) => v.toLowerCase()));
     const sorted = sortAndCap(group.shows.map((s) => ({
       ...s,
       artists: s.artists
-        .filter((a) => a.name.toLowerCase() !== key)
+        .filter((a) => !subjectNames.has(a.name.toLowerCase()))
         .map((a) => ({
           name: a.name,
           genres: a.genres,
@@ -262,15 +297,15 @@ function buildArtistEntities(
     })));
     out.push({
       type: "artist",
-      name: canonicalName,
-      slug: slugify(canonicalName),
+      name: group.canonicalName,
+      slug: group.slug,
       genres: [...group.genres],
       spotifyUrl,
       shows: sorted,
       lastmod: sorted[sorted.length - 1].date,
     });
   }
-  return out;
+  return { artists: out, nameToSlug };
 }
 
 function resolveArtistCanonicalName(
@@ -287,6 +322,7 @@ function resolveArtistCanonicalName(
 function buildCityEntities(
   days: ShowDay[],
   aliasToVenue: Map<string, KnownVenue>,
+  artistSlugMap: Map<string, string>,
 ): CityEntity[] {
   const byCity = new Map<string, EntityShow[]>();
 
@@ -297,7 +333,7 @@ function buildCityEntities(
       if (!event.city) continue;
       const venue = resolveVenue(event.name, aliasToVenue);
       const list = byCity.get(event.city) ?? [];
-      list.push(makeShow(day, event, venue));
+      list.push(makeShow(day, event, venue, artistSlugMap));
       byCity.set(event.city, list);
     }
   }
@@ -321,6 +357,7 @@ function makeShow(
   day: ShowDay,
   event: VenueEvent,
   venue: KnownVenue,
+  artistSlugMap?: Map<string, string>,
 ): EntityShow {
   return {
     date: day.date,
@@ -332,7 +369,7 @@ function makeShow(
     artists: event.artists.map((a) => ({
       name: a.name,
       genres: a.genres,
-      slug: slugify(a.name),
+      slug: artistSlugMap?.get(a.name.toLowerCase()) ?? slugify(a.name),
     })),
     venueName: venue.name,
     venueSlug: slugify(venue.name),
