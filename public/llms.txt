@@ -1,0 +1,53 @@
+# Bay Noise
+
+> Bay Area live show radar. Machine-readable show data, venue lists, and a filterable calendar feed for the San Francisco Bay Area.
+
+Base URL: https://shows.wtf
+
+## Data
+
+- [Shows JSON](https://shows.wtf/shows.json): snapshot with `updated` (YYYY-MM-DD) and `shows[]` grouped by date. Filter to `date >= today` in `America/Los_Angeles`.
+- [Known venues](https://shows.wtf/known-venues.json): curated venue names, cities, addresses, aliases.
+- [Available genres](https://shows.wtf/available-genres.json): sorted genre strings.
+- [Artist cache](https://shows.wtf/artist-cache.json): normalized artist key to name, genres, Spotify URL.
+- [Unmatched venues](https://shows.wtf/unmatched-venues.json): public review queue for venue name matching.
+
+All static JSON is public, unauthenticated, CORS-enabled, and cached for one hour. Data updates monthly.
+
+## Calendar feed
+
+`https://shows.wtf/calendar.ics` returns upcoming shows as iCalendar.
+
+Optional query params (AND across types, OR within repeated params):
+
+- `venues`: repeated; case-insensitive venue name substring.
+- `cities`: repeated; case-insensitive exact city.
+- `artists`: repeated; case-insensitive exact artist name.
+- `preferred`: comma-separated genres; exact case-insensitive match.
+
+Limits: 20 values per param type, 2000 characters total.
+
+Examples:
+
+- https://shows.wtf/calendar.ics
+- https://shows.wtf/calendar.ics?venues=bottom+of+the+hill&venues=924+gilman
+- https://shows.wtf/calendar.ics?cities=oakland&preferred=punk
+- https://shows.wtf/calendar.ics?artists=nerf+herder
+
+## Browsable pages
+
+- Venue: https://shows.wtf/venue/<slug>/
+- Artist: https://shows.wtf/artist/<slug>/
+- City: https://shows.wtf/city/<slug>/
+- Sitemap: https://shows.wtf/sitemap.xml
+
+Pages exist only while the entity has upcoming shows; expired pages return HTTP 404.
+
+## Docs and source
+
+- [Full API docs](https://github.com/RP2/bay-noise/blob/master/docs/api.md)
+- [Source code](https://github.com/RP2/bay-noise)
+
+## Attribution
+
+Data comes from http://www.foopee.com/punk/the-list/ with metadata enrichment from Spotify. Credit Bay Noise, foopee, and Spotify when reusing the data.

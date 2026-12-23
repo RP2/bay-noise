@@ -28,7 +28,16 @@ Each page is self-contained HTML with inline styles, meta tags, and JSON-LD stru
 
 The build also generates index pages at `/venue/`, `/artist/`, and `/city/` that list all entities as links. These hub pages reduce crawl depth for search engines.
 
-The orchestrator lives at `scripts/build-seo-pages.ts`. Pure logic lives at `scripts/seo/{extract,templates,sitemap}.ts`.
+The orchestrator lives at `scripts/build-seo-pages.ts`. Pure logic lives at `scripts/seo/{extract,templates,sitemap}.ts`. The build fails if generated HTML has broken internal links, bad canonicals, or sitemap URLs with no page.
+
+## Developer data
+
+Bay Noise exposes read-only static JSON and a filterable iCal feed. No key or account is needed.
+
+- [API docs](docs/api.md) — schemas, calendar query params, limits, caching, attribution.
+- [`/llms.txt`](https://shows.wtf/llms.txt) — concise machine-readable summary for agents.
+- Data files under `public/` are served at the site root: `shows.json`, `known-venues.json`, `available-genres.json`, `artist-cache.json`, `unmatched-venues.json`.
+- `/calendar.ics` accepts `preferred`, `venues`, `cities`, and `artists` filters.
 
 ## Stack
 
@@ -46,7 +55,7 @@ npm install
 npm run dev        # Vite dev server
 npm test           # Vitest — 300 tests
 npm run pipeline   # Scrape + enrich + rebuild public/shows.json
-npm run build      # tsc + vite build + SEO pages
+npm run build      # tsc + vite build + SEO pages + output checks
 ```
 
 ### Previewing SEO pages
