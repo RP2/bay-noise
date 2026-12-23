@@ -189,19 +189,19 @@ export function generateSeoPages(outputDir: string): void {
   const sitemapEntries: SitemapEntry[] = [
     ...venues.filter((v) => writtenVenueSlugs.has(v.slug)).map((v) => ({
       path: `/venue/${v.slug}/`,
-      lastmod: data.updated,
+      lastmod: v.lastmod,
       priority: SITEMAP_PRIORITIES.venue,
       changefreq: SITEMAP_CHANGEFREQ,
     })),
     ...artists.filter((a) => writtenArtistSlugs.has(a.slug)).map((a) => ({
       path: `/artist/${a.slug}/`,
-      lastmod: data.updated,
+      lastmod: a.lastmod,
       priority: SITEMAP_PRIORITIES.artist,
       changefreq: SITEMAP_CHANGEFREQ,
     })),
     ...cities.filter((c) => writtenCitySlugs.has(c.slug)).map((c) => ({
       path: `/city/${c.slug}/`,
-      lastmod: data.updated,
+      lastmod: c.lastmod,
       priority: SITEMAP_PRIORITIES.city,
       changefreq: SITEMAP_CHANGEFREQ,
     })),

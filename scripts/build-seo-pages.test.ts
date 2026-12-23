@@ -258,6 +258,25 @@ describe("orchestrator file I/O", () => {
     }
   });
 
+  it("uses each page's latest show date as its sitemap lastmod", () => {
+    const { data, knownVenues, artistCache } = loadFixtureData();
+    const { venues } = extractEntities(data, knownVenues, artistCache);
+    const venue = venues.find((v) => v.lastmod !== data.updated);
+    expect(venue).toBeDefined();
+
+    const outputDir = mkdtempSync(join(tmpdir(), "seo-lastmod-"));
+    try {
+      generateSeoPages(outputDir);
+      const sitemap = readFileSync(join(outputDir, "sitemap.xml"), "utf-8");
+      const block = new RegExp(
+        `<loc>https://shows\\.wtf/venue/${venue!.slug}/</loc>\\s*<lastmod>([^<]+)</lastmod>`,
+      ).exec(sitemap);
+      expect(block?.[1]).toBe(venue!.lastmod);
+    } finally {
+      rmSync(outputDir, { recursive: true, force: true });
+    }
+  });
+
   it("writes index pages for venue, artist, and city", () => {
     const outputDir = mkdtempSync(join(tmpdir(), "seo-index-"));
     try {
