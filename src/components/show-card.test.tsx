@@ -78,6 +78,21 @@ describe("ShowCard", () => {
     expect(getByText("+ Add to Calendar")).toBeDefined();
   });
 
+  it("renders Apple and Google Maps links when address is present", () => {
+    const withAddress = { ...show, address: "1233 17th St" };
+    const { getByText } = render(<ShowCard show={withAddress} />);
+    const apple = getByText("Apple Maps").closest("a");
+    const google = getByText("Google Maps").closest("a");
+    expect(apple?.getAttribute("href")).toContain("maps.apple.com");
+    expect(google?.getAttribute("href")).toContain("google.com/maps");
+  });
+
+  it("omits maps links when address is missing", () => {
+    const { queryByText } = render(<ShowCard show={show} />);
+    expect(queryByText("Apple Maps")).toBeNull();
+    expect(queryByText("Google Maps")).toBeNull();
+  });
+
   it("handles null city gracefully", () => {
     const noCity = { ...show, city: null };
     const { container } = render(<ShowCard show={noCity} />);

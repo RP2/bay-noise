@@ -31,7 +31,7 @@ const ARTIST_CACHE_PATH = join(PUBLIC_DIR, "artist-cache.json");
 // Sitemap tuning per the seo plan: venues/cities get 0.7, artists 0.6 (artists
 // are leaf entities, less navigational weight), all "weekly" since shows
 // update nightly but per-page content churns on a week-scale.
-const SITEMAP_PRIORITIES = { venue: 0.7, artist: 0.6, city: 0.7 } as const;
+const SITEMAP_PRIORITIES = { venue: 0.7, artist: 0.6, city: 0.7, hub: 0.8 } as const;
 const SITEMAP_CHANGEFREQ = "weekly";
 
 /**
@@ -186,7 +186,38 @@ export function generateSeoPages(outputDir: string): void {
     cityCount++;
   }
 
+  const latestLastmod = (
+    entities: Array<{ slug: string; lastmod: string }>,
+    written: Set<string>,
+  ): string => {
+    let latest = data.updated;
+    for (const entity of entities) {
+      if (written.has(entity.slug) && entity.lastmod > latest) {
+        latest = entity.lastmod;
+      }
+    }
+    return latest;
+  };
+
   const sitemapEntries: SitemapEntry[] = [
+    {
+      path: "/venue/",
+      lastmod: latestLastmod(venues, writtenVenueSlugs),
+      priority: SITEMAP_PRIORITIES.hub,
+      changefreq: SITEMAP_CHANGEFREQ,
+    },
+    {
+      path: "/artist/",
+      lastmod: latestLastmod(artists, writtenArtistSlugs),
+      priority: SITEMAP_PRIORITIES.hub,
+      changefreq: SITEMAP_CHANGEFREQ,
+    },
+    {
+      path: "/city/",
+      lastmod: latestLastmod(cities, writtenCitySlugs),
+      priority: SITEMAP_PRIORITIES.hub,
+      changefreq: SITEMAP_CHANGEFREQ,
+    },
     ...venues.filter((v) => writtenVenueSlugs.has(v.slug)).map((v) => ({
       path: `/venue/${v.slug}/`,
       lastmod: v.lastmod,

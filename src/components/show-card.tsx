@@ -1,4 +1,5 @@
 import type { ScoredShow, Artist } from "../lib/types.js";
+import { mapLinks } from "../lib/maps.js";
 import { AddToCalendar } from "./add-to-calendar.js";
 
 interface ShowCardProps {
@@ -26,6 +27,7 @@ export function ShowCard({ show, onVenueClick, onArtistClick, onGenreClick }: Sh
   // Deduplicate genres across all artists, flatten to a unique set
     // Raw deduplicated genres from all artists, sorted alphabetically
     const displayedGenres = [...new Set(show.artists.flatMap((a) => a.genres))].sort();
+  const maps = show.address ? mapLinks(show.address, show.city) : null;
 
   return (
     <div class="border border-neutral-200 bg-white p-4 text-neutral-900 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-100">
@@ -72,8 +74,29 @@ export function ShowCard({ show, onVenueClick, onArtistClick, onGenreClick }: Sh
       </ul>
 
       {/* Actions row */}
-      <div class="flex items-center gap-3">
+      <div class="flex flex-wrap items-center gap-3">
         <AddToCalendar date={show.date} venue={venueFromShow(show)} />
+        {maps && (
+          <span class="text-xs text-neutral-500 dark:text-neutral-400">
+            <a
+              href={maps.apple}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline-offset-2 hover:underline"
+            >
+              Apple Maps
+            </a>
+            <span aria-hidden="true" class="mx-1">·</span>
+            <a
+              href={maps.google}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline-offset-2 hover:underline"
+            >
+              Google Maps
+            </a>
+          </span>
+        )}
       </div>
     </div>
   );

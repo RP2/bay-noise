@@ -209,6 +209,13 @@ describe("Cloudflare Pages routing", () => {
     const html = readFileSync("index.html", "utf-8");
     expect(html).toContain('<link rel="canonical" href="https://shows.wtf/" />');
   });
+
+  it("advertises the calendar feed on the SPA home page", () => {
+    const html = readFileSync("index.html", "utf-8");
+    expect(html).toContain(
+      '<link rel="alternate" type="text/calendar" title="Bay Noise show calendar" href="https://shows.wtf/calendar.ics" />',
+    );
+  });
 });
 
 describe("orchestrator file I/O", () => {
@@ -272,6 +279,19 @@ describe("orchestrator file I/O", () => {
         `<loc>https://shows\\.wtf/venue/${venue!.slug}/</loc>\\s*<lastmod>([^<]+)</lastmod>`,
       ).exec(sitemap);
       expect(block?.[1]).toBe(venue!.lastmod);
+    } finally {
+      rmSync(outputDir, { recursive: true, force: true });
+    }
+  });
+
+  it("includes venue, artist, and city hub pages in sitemap", () => {
+    const outputDir = mkdtempSync(join(tmpdir(), "seo-hubs-"));
+    try {
+      generateSeoPages(outputDir);
+      const sitemap = readFileSync(join(outputDir, "sitemap.xml"), "utf-8");
+      expect(sitemap).toContain("<loc>https://shows.wtf/venue/</loc>");
+      expect(sitemap).toContain("<loc>https://shows.wtf/artist/</loc>");
+      expect(sitemap).toContain("<loc>https://shows.wtf/city/</loc>");
     } finally {
       rmSync(outputDir, { recursive: true, force: true });
     }

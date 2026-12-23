@@ -181,6 +181,24 @@ describe("buildVenuePage", () => {
     );
   });
 
+  it("advertises and links to the filtered venue calendar feed", () => {
+    expect(html).toContain(
+      '<link rel="alternate" type="text/calendar" title="Bay Noise show calendar" href="https://shows.wtf/calendar.ics?venues=Bottom%20of%20the%20Hill">',
+    );
+    expect(html).toContain(
+      '<a href="https://shows.wtf/calendar.ics?venues=Bottom%20of%20the%20Hill">Subscribe to these shows (iCal)</a>',
+    );
+  });
+
+  it("includes Apple and Google Maps links from the venue address", () => {
+    expect(html).toContain('href="https://maps.apple.com/?q=1234%20Main%20St%2C%20San%20Francisco"');
+    expect(html).toContain(
+      'href="https://www.google.com/maps/search/?api=1&amp;query=1234%20Main%20St%2C%20San%20Francisco"',
+    );
+    expect(html).toContain("Apple Maps");
+    expect(html).toContain("Google Maps");
+  });
+
   it("null city is handled (no city in meta line)", () => {
     const withCity = buildVenuePage({
       name: "Some Hall",
@@ -272,6 +290,12 @@ describe("buildArtistPage", () => {
 
   it("OG type is profile", () => {
     expect(html).toMatch(/<meta property="og:type" content="profile">/);
+  });
+
+  it("advertises the global calendar feed", () => {
+    expect(html).toContain(
+      '<link rel="alternate" type="text/calendar" title="Bay Noise show calendar" href="https://shows.wtf/calendar.ics">',
+    );
   });
 
   it("JSON-LD contains @type: MusicGroup", () => {
@@ -374,6 +398,15 @@ describe("buildCityPage", () => {
     );
     expect(html).toMatch(
       /<a href="\/venue\/bottom-of-the-hill\/">Bottom of the Hill<\/a>/,
+    );
+  });
+
+  it("advertises and links to the filtered city calendar feed", () => {
+    expect(html).toContain(
+      '<link rel="alternate" type="text/calendar" title="Bay Noise show calendar" href="https://shows.wtf/calendar.ics?cities=Oakland">',
+    );
+    expect(html).toContain(
+      '<a href="https://shows.wtf/calendar.ics?cities=Oakland">Subscribe to these shows (iCal)</a>',
     );
   });
 
@@ -498,6 +531,16 @@ describe("all page types: CTA and styling", () => {
     ["city", cityHtml],
   ])("%s: contains shared CSS (dark background color)", (_label, html) => {
     expect(html).toContain("#0a0a0a");
+  });
+
+  it.each([
+    ["venue", venueHtml],
+    ["artist", artistHtml],
+    ["city", cityHtml],
+  ])("%s: footer links to hub pages", (_label, html) => {
+    expect(html).toContain('<a href="/venue/">');
+    expect(html).toContain('<a href="/artist/">');
+    expect(html).toContain('<a href="/city/">');
   });
 });
 

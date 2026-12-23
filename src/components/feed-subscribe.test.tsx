@@ -22,6 +22,13 @@ describe("FeedSubscribe", () => {
     expect(getByText("Copy")).toBeDefined();
   });
 
+  it("renders an Open in Calendar link using webcal://", () => {
+    const { getByText } = render(<FeedSubscribe url="https://example.com/calendar.ics?cities=oakland" />);
+    expect(getByText("Open in Calendar").closest("a")?.getAttribute("href")).toBe(
+      "webcal://example.com/calendar.ics?cities=oakland",
+    );
+  });
+
   it("copies URL when copy button is clicked", async () => {
     const { getByText } = render(<FeedSubscribe url="https://example.com/calendar.ics" />);
     fireEvent.click(getByText("Copy"));

@@ -10,6 +10,8 @@
  * only file allowed to read or write files.
  */
 
+import { mapLinks } from "../../src/lib/maps.js";
+
 interface ArtistRef {
   name: string;
   genres: string[];
@@ -85,6 +87,7 @@ a:hover { color: #fff; }
   border: 1px solid #404040; text-decoration: none; font-weight: 600;
 }
 .cta:hover { border-color: #f5f5f5; }
+.subscribe { margin: 1.5rem 0 0; font-size: .95rem; }
 .site-footer {
   border-top: 1px solid #262626; text-align: center; padding: 1.5rem 1rem;
   color: #737373; font-size: .8rem;
@@ -99,6 +102,11 @@ a:hover { color: #fff; }
 const SITE_NAME = "Bay Noise";
 const SITE_URL = "https://shows.wtf";
 const OG_IMAGE = `${SITE_URL}/icon-512.png`;
+const CALENDAR_URL = `${SITE_URL}/calendar.ics`;
+
+function calendarUrlFor(param: "venues" | "cities", value: string): string {
+  return `${CALENDAR_URL}?${param}=${encodeURIComponent(value)}`;
+}
 // NOTE(port): CTA copy is fixed across all three page types per plan §2.7
 // ("Browse all Bay Area shows →"). The arrow is U+2192.
 const CTA_TEXT = "Browse all Bay Area shows \u2192";
@@ -107,7 +115,7 @@ const CTA_TEXT = "Browse all Bay Area shows \u2192";
 // cap still produces a page under Google's ~100KB guidance.
 const MAX_SHOWS_PER_PAGE = 50;
 
-const FOOTER_HTML = `Bay Noise \u2014 your personal Bay Area show radar \u00b7 <a href="${SITE_URL}">shows.wtf</a>`;
+const FOOTER_HTML = `Bay Noise \u2014 your personal Bay Area show radar \u00b7 <a href="/venue/">Venues</a> \u00b7 <a href="/artist/">Artists</a> \u00b7 <a href="/city/">Cities</a> \u00b7 <a href="${SITE_URL}">shows.wtf</a>`;
 
 /**
  * Escape characters that have special meaning in HTML so dynamic text can
@@ -179,6 +187,7 @@ interface HeadOptions {
   canonicalUrl: string;
   ogType: "website" | "profile" | "article";
   jsonLd: unknown;
+  feedUrl?: string;
 }
 
 function renderHead(opts: HeadOptions): string {
@@ -192,6 +201,7 @@ function renderHead(opts: HeadOptions): string {
   <title>${escapeHtml(opts.title)}</title>
   <meta name="description" content="${escapeHtml(opts.description)}">
   <link rel="canonical" href="${escapeHtml(opts.canonicalUrl)}">
+  <link rel="alternate" type="text/calendar" title="Bay Noise show calendar" href="${escapeHtml(opts.feedUrl ?? CALENDAR_URL)}">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
   <!-- Open Graph -->
@@ -218,13 +228,14 @@ function renderHead(opts: HeadOptions): string {
   <main>`;
 }
 
-function renderShell(opts: { h1: string; metaLine: string; showArticles: string }): string {
+function renderShell(opts: { h1: string; metaLine: string; showArticles: string; feedUrl?: string }): string {
   return `    <h1>${escapeHtml(opts.h1)}</h1>
     <p class="meta">${opts.metaLine}</p>
     <section class="shows">
       <h2>Upcoming shows</h2>
       ${opts.showArticles}
     </section>
+    ${opts.feedUrl ? `<p class="subscribe"><a href="${escapeHtml(opts.feedUrl)}">Subscribe to these shows (iCal)</a></p>` : ""}
     <a class="cta" href="/">${escapeHtml(CTA_TEXT)}</a>
   </main>
   <footer class="site-footer">
@@ -321,7 +332,18 @@ export function buildVenuePage(opts: {
   const cityClause = opts.city ? ` in ${opts.city}` : "";
   const description = `See upcoming live shows at ${opts.name}${cityClause}. Dates, times, prices, and artists. Updated ${opts.updated}.`;
   const canonicalUrl = `${SITE_URL}/venue/${opts.slug}/`;
-  const metaLine = joinNonNull([opts.city, opts.address]);
+  const feedUrl = calendarUrlFor("venues", opts.name);
+  const metaParts = [opts.city, opts.address]
+    .filter((part): part is string => Boolean(part))
+    .map(escapeHtml);
+  const maps = mapLinks(opts.address, opts.city);
+  if (maps) {
+    metaParts.push(
+      `<a href="${escapeHtml(maps.apple)}" rel="noopener">Apple Maps</a>`,
+      `<a href="${escapeHtml(maps.google)}" rel="noopener">Google Maps</a>`,
+    );
+  }
+  const metaLine = metaParts.join(" \u00b7 ");
   const articles = shows.map(renderVenueShowArticle).join("\n    ");
 
   const address = buildAddress(opts.city, opts.address);
@@ -361,8 +383,8 @@ export function buildVenuePage(opts: {
   });
 
   return (
-    renderHead({ title, description, canonicalUrl, ogType: "website", jsonLd: ld })
-    + renderShell({ h1: opts.name, metaLine: escapeHtml(metaLine), showArticles: articles })
+    renderHead({ title, description, canonicalUrl, ogType: "website", jsonLd: ld, feedUrl })
+    + renderShell({ h1: opts.name, metaLine, showArticles: articles, feedUrl })
   );
 }
 
@@ -446,6 +468,7 @@ export function buildCityPage(opts: {
   const title = `Upcoming live shows in ${opts.name} \u2014 Bay Noise`;
   const description = `Browse upcoming live music and shows in ${opts.name}. Venues, dates, artists, and tickets. Updated ${opts.updated}.`;
   const canonicalUrl = `${SITE_URL}/city/${opts.slug}/`;
+  const feedUrl = calendarUrlFor("cities", opts.name);
   const articles = shows.map(renderCityShowArticle).join("\n    ");
   const uniqueVenues = new Set(shows.map((s) => s.venueName));
   const metaLine = `${shows.length} upcoming show${shows.length === 1 ? "" : "s"} across ${uniqueVenues.size} venue${uniqueVenues.size === 1 ? "" : "s"}`;
@@ -485,8 +508,8 @@ export function buildCityPage(opts: {
   });
 
   return (
-    renderHead({ title, description, canonicalUrl, ogType: "website", jsonLd: ld })
-    + renderShell({ h1: `Live shows in ${opts.name}`, metaLine: escapeHtml(metaLine), showArticles: articles })
+    renderHead({ title, description, canonicalUrl, ogType: "website", jsonLd: ld, feedUrl })
+    + renderShell({ h1: `Live shows in ${opts.name}`, metaLine: escapeHtml(metaLine), showArticles: articles, feedUrl })
   );
 }
 

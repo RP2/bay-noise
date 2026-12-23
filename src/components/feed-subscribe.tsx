@@ -7,6 +7,7 @@ interface FeedSubscribeProps {
 
 export function FeedSubscribe({ url, onClose }: FeedSubscribeProps) {
   const [copied, setCopied] = useState(false);
+  const webcalUrl = url.replace(/^https?:\/\//i, "webcal://");
 
   useEffect(() => {
     setCopied(false);
@@ -66,6 +67,12 @@ export function FeedSubscribe({ url, onClose }: FeedSubscribeProps) {
         >
           {copied ? "Copied!" : "Copy"}
         </button>
+        <a
+          href={webcalUrl}
+          class="shrink-0 border border-neutral-300 bg-white px-2 py-1 text-xs text-neutral-700 hover:bg-black hover:text-white dark:border-neutral-600 dark:bg-neutral-900 dark:text-neutral-200 dark:hover:bg-white dark:hover:text-black"
+        >
+          Open in Calendar
+        </a>
       </div>
     </div>
   );
