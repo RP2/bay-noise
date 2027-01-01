@@ -762,7 +762,8 @@
       "Gilman Brewing Co., 912 Gilman Street",
       "Gilman Brewing, 912 Gilman Street, Berkeley",
       "Gilman Brewery Company, 912 Gilman Street, Berkeley",
-      "Gilman Brewery, 912 Gilman Street, Berkeley"
+      "Gilman Brewery, 912 Gilman Street, Berkeley",
+      "Gilman Brewery Company, Berkeley"
     ]
   },
   {
@@ -1102,7 +1103,8 @@
     "city": "San Francisco",
     "address": "65 Capp Street",
     "aliases": [
-      "Lost Church, S.F."
+      "Lost Church, S.F.",
+      "Lost Church, Santa Rosa"
     ]
   },
   {
@@ -1752,7 +1754,8 @@
       "Shoreline Ampheater, Mountain View",
       "Shoreline Amphteater, Mountain View",
       "Shoreline Theater, Mountain View",
-      "Shoreline Amptheater, Mountain View"
+      "Shoreline Amptheater, Mountain View",
+      "Shoreline Amphtheater, Mountain View"
     ]
   },
   {
@@ -1940,7 +1943,8 @@
     "address": null,
     "aliases": [
       "Thrillhouse Records, S.F.",
-      "Thrillhouse Recorrds, S.F."
+      "Thrillhouse Recorrds, S.F.",
+      "Thrillhouse Reoorcs, S.F."
     ]
   },
   {

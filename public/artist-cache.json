@@ -38816,5 +38816,4318 @@
   "moonlight princesses": {
     "name": "Moonlight Princesses",
     "genres": []
+  },
+  "eazybaked": {
+    "name": "EAZYBAKED",
+    "genres": [
+      "bass music",
+      "dubstep",
+      "riddim"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1ZbT8FIqEc0cktnu6mNlvv"
+  },
+  "aydo8": {
+    "name": "AYDO8",
+    "genres": [
+      "melodic bass"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6gdxAwlMzXUGuYRjPhgHbR"
+  },
+  "blunt force trama": {
+    "name": "Blunt Force Trama",
+    "genres": []
+  },
+  "chrysalis": {
+    "name": "CHRYSALIS",
+    "genres": [
+      "breakcore",
+      "liquid funk",
+      "drum and bass",
+      "jungle"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5hu2iPsNzyhzIobH3xtwO9"
+  },
+  "firelily": {
+    "name": "Firelily",
+    "genres": []
+  },
+  "party owl": {
+    "name": "Party Owl",
+    "genres": []
+  },
+  "nekron 99": {
+    "name": "Nekron 99",
+    "genres": [
+      "stoner metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6uYEV73SnXIZJvzGiVwi8Z"
+  },
+  "nomezee": {
+    "name": "Nomezee",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4zcZ9sRBDQrns0wdHT8nio"
+  },
+  "till failure": {
+    "name": "Till Failure",
+    "genres": [
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2scBmMM8fajg9kxK0JEszF"
+  },
+  "off top": {
+    "name": "Off Top",
+    "genres": []
+  },
+  "manos de fierro": {
+    "name": "Manos De Fierro",
+    "genres": [
+      "hardcore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0bZA9B70mJo7uI0sG8EJmV"
+  },
+  "four winds away": {
+    "name": "Four Winds Away",
+    "genres": [
+      "metalcore",
+      "mathcore",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0JjSh6aJ3kY5laTj4K7jmd"
+  },
+  "her devotion": {
+    "name": "Her Devotion",
+    "genres": []
+  },
+  "torena": {
+    "name": "Torena",
+    "genres": [
+      "hardcore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4ztw1osWvWdDUytjvTDk8b"
+  },
+  "watch your fall": {
+    "name": "Watch You Fall",
+    "genres": [
+      "metalcore",
+      "mathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4FFoernyGlYXSyXwOXlKeZ"
+  },
+  "apocryment": {
+    "name": "Apocryment",
+    "genres": [
+      "melodic death metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/12GJ4FbOE3kNlXsJlnCwM6"
+  },
+  "big sandy  hi flyrite boys": {
+    "name": "Big Sandy & His Fly-Rite Boys",
+    "genres": [
+      "rockabilly",
+      "psychobilly"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2LOf1HpUxBqvz3WIdNPdBv"
+  },
+  "el brick": {
+    "name": "El Brick",
+    "genres": []
+  },
+  "nipslip": {
+    "name": "Nip Slip",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6EXuLHxnlvCdk2fnpQwvxr"
+  },
+  "maray fuego": {
+    "name": "Maray Fuego",
+    "genres": [
+      "folk punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/33uxrvHZxRufTC75rCFcW1"
+  },
+  "dante manalo": {
+    "name": "Dante Manalo",
+    "genres": []
+  },
+  "ieater": {
+    "name": "Ieater",
+    "genres": []
+  },
+  "florez rain": {
+    "name": "Florez Rain",
+    "genres": []
+  },
+  "algoslave casanova": {
+    "name": "Algoslave, Casanova",
+    "genres": []
+  },
+  "frame by frame": {
+    "name": "Frame By Frame",
+    "genres": []
+  },
+  "since we were kids": {
+    "name": "Since We Were Kids",
+    "genres": [
+      "hardcore punk",
+      "skate punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6yAy4cqgPIXKLVjkGmRZX2"
+  },
+  "violent handjob": {
+    "name": "Violent Handjobs",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/38Xp3lotctU6KMmnPdf0hu"
+  },
+  "pacific mambo orchestra": {
+    "name": "Pacific Mambo Orchestra",
+    "genres": [
+      "latin jazz",
+      "mambo",
+      "salsa",
+      "big band"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3H621DNipoQXGkWw86bAT7"
+  },
+  "icaricia": {
+    "name": "icaricia",
+    "genres": []
+  },
+  "sobeit": {
+    "name": "sobeit",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2jBr55dMjv6OjYRBskjNoS"
+  },
+  "death creation": {
+    "name": "Death Creation",
+    "genres": []
+  },
+  "commute": {
+    "name": "Commuter",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3QyL66KqAuPAlSSF3PkEYk"
+  },
+  "bastard machine": {
+    "name": "Bastard Machine",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1xy0w85875zZhGosJShORz"
+  },
+  "saigon": {
+    "name": "Saigon Kick",
+    "genres": [
+      "glam metal",
+      "glam rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1Qt3QdA0ZoOoeWfrJzA12d"
+  },
+  "jinx jones  the kingtones": {
+    "name": "Jinx Jones & The Kingtones",
+    "genres": []
+  },
+  "slider": {
+    "name": "Slider",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3VwcD4FbDvFP3axPzHz4g2"
+  },
+  "stain coalition": {
+    "name": "Stain Coalition",
+    "genres": []
+  },
+  "10 cash reward": {
+    "name": "Cash",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3E3r2CrycugdkrW0lvBsIT"
+  },
+  "princess520": {
+    "name": "Princess520",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5QEltPS4fVoWISWiUBrXh8"
+  },
+  "model plane hijack": {
+    "name": "Model Plane Hijack",
+    "genres": []
+  },
+  "quedronol": {
+    "name": "Quedronol",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6HNPwTAPT2teyY43GsJBBB"
+  },
+  "hits1": {
+    "name": "Hits1",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2VBBySpOv9VORY0u2EVhBa"
+  },
+  "ledas revenge": {
+    "name": "Leda's Revenge",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5I4e1iEdyMgsuFalvwgUmb"
+  },
+  "one eight seven": {
+    "name": "ONE EIGHT SEVEN",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/759ECl8kYpu9GdaXPDr7H4"
+  },
+  "evening arrangement": {
+    "name": "The Evening Arrangement",
+    "genres": [
+      "post-hardcore",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/09ZLafq3maxu9eVCZag6c1"
+  },
+  "with all vansished": {
+    "name": "With All Vansished",
+    "genres": []
+  },
+  "dally raised the gun": {
+    "name": "Dally Raised the Gun",
+    "genres": [
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3DC3cWrfaJC0m3Ao84XtPo"
+  },
+  "roselit bone": {
+    "name": "Roselit Bone",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/37ycePIPQXwy6rXkjMLojU"
+  },
+  "levi thomas": {
+    "name": "Levi Thomas",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5izTgXBjBrr8Ce6cLucRwW"
+  },
+  "jimmie doolittle": {
+    "name": "Jimmie Doolittle",
+    "genres": []
+  },
+  "icarus": {
+    "name": "Icarus",
+    "genres": []
+  },
+  "screenshot": {
+    "name": "Screenshot",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4e5gHIdXAQzZivUBVGQOPv"
+  },
+  "sideview mirror": {
+    "name": "Sideview Mirror",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/72KwLhSP1GVpNJTboYsNHE"
+  },
+  "dj seesh": {
+    "name": "dj Seesh",
+    "genres": []
+  },
+  "cormac": {
+    "name": "Cormac Begley",
+    "genres": [
+      "celtic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/42FloaMaaAm4ZCYWByf2kd"
+  },
+  "fear of horses": {
+    "name": "Fear of Horses",
+    "genres": [
+      "screamo",
+      "midwest emo",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7xOHTpszt5y2zxI4t6AHLP"
+  },
+  "adibedlam": {
+    "name": "ADI-BEDLAM",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0x7LzxhkM0ZTdURnKKKmY8"
+  },
+  "atypical": {
+    "name": "Atypical",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2Lid89K53lH2COcvMU6FUe"
+  },
+  "ten step draw": {
+    "name": "Ten Step Draw",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0aEuenXplfZF5hZZMacOTB"
+  },
+  "bad decade": {
+    "name": "Bad Decade",
+    "genres": []
+  },
+  "chess": {
+    "name": "Chess",
+    "genres": []
+  },
+  "kim font": {
+    "name": "Kim Font",
+    "genres": []
+  },
+  "clay birds": {
+    "name": "Clay Birds",
+    "genres": [
+      "screamo",
+      "midwest emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0D88sHQmeQ6cO4kBTbzAri"
+  },
+  "eulalia": {
+    "name": "eulalia",
+    "genres": [
+      "screamo",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0vbUggJzKzkb7R6wYrtElv"
+  },
+  "anti groupies": {
+    "name": "The Anti Groupies",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/36L3bzppf1kkNuCgg5SAta"
+  },
+  "perch  enemy of my enemy": {
+    "name": "Perch & Enemy Of My Enemy",
+    "genres": []
+  },
+  "gavin turner": {
+    "name": "Gavin Turek",
+    "genres": [
+      "nu disco"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/17czHqI0Lwj2V3htvm8afG"
+  },
+  "dj jaded": {
+    "name": "DJ Jaded",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5zFQYDGgTNb0eUNcb0tyEy"
+  },
+  "universe": {
+    "name": "Universe",
+    "genres": [
+      "hyperpop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/30RtxAnENaOe9XNqA4UxZW"
+  },
+  "dj the singapore selector": {
+    "name": "dj The Singapore Selector",
+    "genres": []
+  },
+  "dj sir rudy blackout": {
+    "name": "dj Sir Rudy Blackout",
+    "genres": []
+  },
+  "absolute darkness": {
+    "name": "Absolute Darkness",
+    "genres": [
+      "thrash metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5m4EIiSaE9xGPPCs6PzNGR"
+  },
+  "all to the grave": {
+    "name": "All To The Grave",
+    "genres": [
+      "thrash metal",
+      "speed metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6NtsUHaC4BjFiQTNZD6Wq0"
+  },
+  "hangnail": {
+    "name": "Hangnail",
+    "genres": [
+      "christian rock",
+      "christian alternative rock",
+      "skate punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/35cOM2spPNWjEJbp7AMeJS"
+  },
+  "stinkbug": {
+    "name": "Stinkbug",
+    "genres": [
+      "nu metal",
+      "rap metal",
+      "alternative metal",
+      "industrial metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/17c8Lddi3bOPZ91T3gcXxs"
+  },
+  "cattle pass": {
+    "name": "Cattle Pass",
+    "genres": []
+  },
+  "press start": {
+    "name": "Press Start",
+    "genres": []
+  },
+  "studio phoebe": {
+    "name": "Phoebe Bridgers",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1r1uxoy19fzMxunt3ONAkG"
+  },
+  "rage on parade the last decae": {
+    "name": "Rage On Parade, The Last Decae",
+    "genres": []
+  },
+  "zachary rodell": {
+    "name": "Zachary Rodell",
+    "genres": []
+  },
+  "dj andy cabic": {
+    "name": "dj Andy Cabic",
+    "genres": []
+  },
+  "katzpascale": {
+    "name": "KatzPascale",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/23vJAg53gio3DsY5jJof5H"
+  },
+  "bay city shakers": {
+    "name": "Bay City Shakers",
+    "genres": []
+  },
+  "sua": {
+    "name": "SUA",
+    "genres": []
+  },
+  "hozier": {
+    "name": "Hozier",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2FXC3k01G6Gw61bmprjgqS"
+  },
+  "lumineers": {
+    "name": "The Lumineers",
+    "genres": [
+      "folk pop",
+      "indie folk",
+      "folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/16oZKvXb6WkQlVAjwo2Wbg"
+  },
+  "mt joy": {
+    "name": "Mt. Joy",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/69tiO1fG8VWduDl3ji2qhI"
+  },
+  "of monsters and men": {
+    "name": "Of Monsters and Men",
+    "genres": [
+      "folk pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4dwdTW1Lfiq0cM8nBAqIIz"
+  },
+  "vance joy": {
+    "name": "Vance Joy",
+    "genres": [
+      "folk pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/10exVja0key0uqUkk6LJRT"
+  },
+  "edward sharpe  the magnetic zeros": {
+    "name": "Edward Sharpe & The Magnetic Zeros",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7giUHu5pv6YTZgSkxxCcgh"
+  },
+  "fleet foxes": {
+    "name": "Fleet Foxes",
+    "genres": [
+      "folk",
+      "indie folk",
+      "indie"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4EVpmkEwrLYEg6jIsiPMIb"
+  },
+  "nathaniel rateliff  the night sweats": {
+    "name": "Nathaniel Rateliff & The Night Sweats",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/02seUFsFQP7TH4hLrTj77o"
+  },
+  "sam fender": {
+    "name": "Sam Fender",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc"
+  },
+  "george ezra": {
+    "name": "George Ezra",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
+  },
+  "james bay": {
+    "name": "James Bay",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4EzkuveR9pLvDVFNx6foYD"
+  },
+  "caamp": {
+    "name": "Caamp",
+    "genres": [
+      "indie folk",
+      "folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0wyMPXGfOuQzNR54ujR9Ix"
+  },
+  "kaleo": {
+    "name": "KALEO",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7jdFEYD2LTYjfwxOdlVjmc"
+  },
+  "chance pea": {
+    "name": "Chance Peña",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4lhUHpVOXmkEBGGHV71QCh"
+  },
+  "oh hellos": {
+    "name": "The Oh Hellos",
+    "genres": [
+      "folk pop",
+      "christian folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3Fe3pszR2t4TOBVz41B1WR"
+  },
+  "various areas": {
+    "name": "Various Areas",
+    "genres": []
+  },
+  "from vega": {
+    "name": "From Vega",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1yiUexNp9vCAxr5dLS9WOk"
+  },
+  "ribval plague": {
+    "name": "Ribval Plague",
+    "genres": []
+  },
+  "demonsmoke": {
+    "name": "Demonsmoke",
+    "genres": [
+      "sludge metal",
+      "drone metal",
+      "stoner metal",
+      "doom metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0ccduEugvh65GtrPBd5UU9"
+  },
+  "sweat": {
+    "name": "Sweat",
+    "genres": []
+  },
+  "neighborhood brats": {
+    "name": "Neighborhood Brats",
+    "genres": [
+      "riot grrrl",
+      "queercore",
+      "hardcore punk",
+      "punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2OQoYYxZxDpZgN1D14DPcY"
+  },
+  "alamo mission band": {
+    "name": "Alamo Mission Band",
+    "genres": []
+  },
+  "cluttered grotto": {
+    "name": "CLUTTERED GROTTO",
+    "genres": [
+      "egg punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/06x255cflZzZRnqmjbxAa4"
+  },
+  "shawn33b0": {
+    "name": "Shawn33B0",
+    "genres": []
+  },
+  "smilies": {
+    "name": "Smilies",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1XMUdnEHaWvDrhwXV3M4Cr"
+  },
+  "hyde peyton": {
+    "name": "Hyde Peyton",
+    "genres": []
+  },
+  "morning fix": {
+    "name": "Morning Fix",
+    "genres": []
+  },
+  "ana popovic": {
+    "name": "Ana Popovic",
+    "genres": [
+      "blues",
+      "modern blues",
+      "blues rock",
+      "soul blues"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5kPUAJihniO5WfEfbOCjLf"
+  },
+  "foster cat co": {
+    "name": "Cat Foster",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3JaN0csnxhU5UMUvlZgq8d"
+  },
+  "dogwood": {
+    "name": "Dogwood Tales",
+    "genres": [
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0DayBebjy093KRzvtkz9S5"
+  },
+  "repunknante": {
+    "name": "Repunknante",
+    "genres": []
+  },
+  "los punks": {
+    "name": "Los Punks",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6jrslwlfSIMqFSMHVURwMP"
+  },
+  "stjma": {
+    "name": "Stjma",
+    "genres": []
+  },
+  "ghost alive": {
+    "name": "GHOST ALIVE",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6ZZMtrtjKJ7929lRe67toL"
+  },
+  "buyer": {
+    "name": "Buyer",
+    "genres": []
+  },
+  "met ai": {
+    "name": "Met AI",
+    "genres": []
+  },
+  "dj thor": {
+    "name": "dj Thor",
+    "genres": []
+  },
+  "dont fear the end": {
+    "name": "dont fear the end",
+    "genres": [
+      "deathcore",
+      "mathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6IhNTeQWJ3yTYxB5SX7pUe"
+  },
+  "call me the boxer": {
+    "name": "callmetheboxer",
+    "genres": [
+      "mathcore",
+      "screamo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4KeotapSB6dl52V8g220oa"
+  },
+  "minerva hoyt": {
+    "name": "Minerva Hoyt",
+    "genres": [
+      "mathcore",
+      "screamo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1YvsAkbcQgywjxfyGV2CHP"
+  },
+  "anvilchandelier": {
+    "name": "anvilchandelier",
+    "genres": [
+      "metalcore",
+      "mathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6G02hrjyYGItFvTmN27XQH"
+  },
+  "leann rimes": {
+    "name": "LeAnn Rimes",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2d3VHzlOEwXvmBdS4pzOPL"
+  },
+  "alexander james": {
+    "name": "Alexander James",
+    "genres": []
+  },
+  "vagrancy": {
+    "name": "Vagrancy",
+    "genres": []
+  },
+  "wyatt smith": {
+    "name": "Wyatt Smith",
+    "genres": [
+      "lo-fi indie",
+      "slowcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2ojPjUHMgAjREvG9cBCA09"
+  },
+  "immersion": {
+    "name": "Immersion",
+    "genres": [
+      "krautrock",
+      "experimental jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/70rsyhGzfQKX1k8QZDzK1d"
+  },
+  "spectrum navigate with naut humon": {
+    "name": "Spectrum Navigate With Naut Humon",
+    "genres": []
+  },
+  "pabsy": {
+    "name": "Pabsy",
+    "genres": []
+  },
+  "airplug": {
+    "name": "Airplug",
+    "genres": [
+      "math rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3Pr7KK8nHA1lAS1p2ndFpP"
+  },
+  "angst hase pfeffer nase": {
+    "name": "Angst Hase Pfeffer Nase",
+    "genres": []
+  },
+  "jenny graf": {
+    "name": "Jenny Graf",
+    "genres": []
+  },
+  "bonus beast": {
+    "name": "Bonus Beast",
+    "genres": []
+  },
+  "imminent burial": {
+    "name": "Imminent Burial",
+    "genres": []
+  },
+  "dick stusso": {
+    "name": "Dick Stusso",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7yUlwLhbOmjtsj4Uk5mviU"
+  },
+  "dj vetiver": {
+    "name": "dj Vetiver",
+    "genres": []
+  },
+  "orange vanilla": {
+    "name": "Orange Villa",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1Zfvu3KDmISwHwOuU8eXH5"
+  },
+  "interstellar soundscapes": {
+    "name": "Interstellar Soundscapes",
+    "genres": []
+  },
+  "kev choice": {
+    "name": "Kev Choice",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1a1ba9POHlqdk5VnQW9XN5"
+  },
+  "heres where it all ends": {
+    "name": "Here's Where It All Ends",
+    "genres": []
+  },
+  "any last words": {
+    "name": "Any last words",
+    "genres": [
+      "post-hardcore",
+      "screamo",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4elZWFsvkxdPP9mtl7ThKV"
+  },
+  "mystery signal": {
+    "name": "The Mystery Signal",
+    "genres": [
+      "idm",
+      "industrial"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4yIflxvntjzVRnnL1uCxKY"
+  },
+  "gary d pryor": {
+    "name": "Gary D Pryor",
+    "genres": []
+  },
+  "spacebrane 5": {
+    "name": "SpaceBrane .5",
+    "genres": []
+  },
+  "aurora borealis": {
+    "name": "AURORA",
+    "genres": [
+      "norwegian pop",
+      "art pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1WgXqy2Dd70QQOU7Ay074N"
+  },
+  "endless honeymoon": {
+    "name": "Endless Honeymoon",
+    "genres": []
+  },
+  "shot of grace": {
+    "name": "Shot of Grace",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1oPPzBPDEFwvyPJOKjR97m"
+  },
+  "tired grandfather": {
+    "name": "Tired Grandfather",
+    "genres": []
+  },
+  "faith prince": {
+    "name": "Faith Prince",
+    "genres": [
+      "musicals"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1lrPNYVtvuiB3lmOjbyJc9"
+  },
+  "heroic dose": {
+    "name": "Heroic Doses",
+    "genres": [
+      "math rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/55cwzGJ7U8LrsMptP70w2I"
+  },
+  "go away robot": {
+    "name": "Go Away Robot",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4Si1LIGUJnCfr8qRnAOUSn"
+  },
+  "varella": {
+    "name": "Varella",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0TjRStysRj2mwstKsyFgPJ"
+  },
+  "control yo dawg": {
+    "name": "Control Yo Dawg",
+    "genres": []
+  },
+  "silverback": {
+    "name": "Silverback 916",
+    "genres": [
+      "hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5PvVc0qE26RzTTxLaJpdhX"
+  },
+  "grooblen": {
+    "name": "Grooblen",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2iqxgVIMPVlzqf5zeXXSmp"
+  },
+  "trianna and the heavy hitters": {
+    "name": "The Heavy Heavy",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5WSRRbhBJlhqvzgbOm3U2Q"
+  },
+  "la reezy": {
+    "name": "La Reezy",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2uVTJrWgoWoJmImS2I0KVE"
+  },
+  "bird martinez": {
+    "name": "Andrew Martinez",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7n3l13mQMyuPK0YGgUAn0z"
+  },
+  "daniel alvarez": {
+    "name": "Daniel Alvarez",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/18k6sSEraXpkJuzZMdvoRJ"
+  },
+  "black rattler": {
+    "name": "The Black Rattler",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/18pdi8PmLGPCZyBiAUCw2y"
+  },
+  "marty robbins ghost": {
+    "name": "Marty Robbins",
+    "genres": [
+      "classic country",
+      "outlaw country",
+      "country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0Xi59sEw38vRvwleSAVqoo"
+  },
+  "maxwell oaks": {
+    "name": "Maxwell Oaks",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0Rtu7I23v5vbwEmf07yIhD"
+  },
+  "sam hirst": {
+    "name": "sam hirst",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6Ux8eUF6uIb7Mr6yHX4n26"
+  },
+  "ghost city": {
+    "name": "Ghost City",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6lvoAjukrpoW5yTIjtDT3J"
+  },
+  "straight tequila night": {
+    "name": "Straight Tequila Night",
+    "genres": []
+  },
+  "wynde": {
+    "name": "Wynde",
+    "genres": []
+  },
+  "stone crowe": {
+    "name": "Stone Crowe",
+    "genres": []
+  },
+  "gay eldesy daughter": {
+    "name": "Eldest Daughter",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0BLKkhXNvJMaRm1Gdw0Li3"
+  },
+  "diference": {
+    "name": "Differences",
+    "genres": [
+      "melodic hardcore",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5VLTSXrfwtiXOZLJWVSMnj"
+  },
+  "ante": {
+    "name": "Ante",
+    "genres": []
+  },
+  "mr radical and our fight": {
+    "name": "Mr. Radical And Our Fight",
+    "genres": []
+  },
+  "anxious arms": {
+    "name": "Anxious Arms",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6MPrbzK42sqreIHl9xdpId"
+  },
+  "iinarcs": {
+    "name": "Iinarcs",
+    "genres": []
+  },
+  "vampires everywhere": {
+    "name": "Vampires Everywhere!",
+    "genres": [
+      "screamo",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2RJ0cQlHOmiZ7JuHBwgUbV"
+  },
+  "foxcult": {
+    "name": "FOXCULT",
+    "genres": [
+      "metalcore",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7L6kMvKSw3xxrjQjkHxTVO"
+  },
+  "culture spy": {
+    "name": "Culture Spy",
+    "genres": []
+  },
+  "pussy whipped": {
+    "name": "Pussy Whipped",
+    "genres": []
+  },
+  "simulation sarai": {
+    "name": "Simulation Sarai",
+    "genres": []
+  },
+  "rock shed rangers": {
+    "name": "Rock Shed Rangers",
+    "genres": [
+      "ska"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5iHO13kHbvliJJcxlcCiPZ"
+  },
+  "five for fighting with string quartet": {
+    "name": "Five For Fighting",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7FgMLbnZVrEnir95O0YujA"
+  },
+  "lace and lee": {
+    "name": "Lace and Lee",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6mZxynmGCJdbHt9pch26aB"
+  },
+  "dj meredith marks": {
+    "name": "DJ Meredith Marks",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6BfvHRcF3xJ4zON7izbyrZ"
+  },
+  "super coze": {
+    "name": "Super Coze",
+    "genres": []
+  },
+  "charm wolrd": {
+    "name": "Charm Wolrd",
+    "genres": []
+  },
+  "escape from the zoo": {
+    "name": "Escape From The Zoo",
+    "genres": [
+      "folk punk",
+      "anti-folk",
+      "ska punk",
+      "punk",
+      "ska"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1kaJf2YdbX5rWUQLTAHhwd"
+  },
+  "ghost town gospel": {
+    "name": "Ghost Town Gospel",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/09i3xjUbGr0z5jLWQeb4e9"
+  },
+  "greg rekus": {
+    "name": "Greg Rekus",
+    "genres": [
+      "doom metal",
+      "anti-folk",
+      "folk punk",
+      "celtic punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3Ba5FnkAFCGoMZXOMeG1yp"
+  },
+  "vanessa jean": {
+    "name": "Vanessa Jean Speckman",
+    "genres": [
+      "folk punk",
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5fdg0BeTSoShWcHLCGoO6G"
+  },
+  "speckman": {
+    "name": "Speckman",
+    "genres": []
+  },
+  "micah schnable": {
+    "name": "Micah Schnabel",
+    "genres": [
+      "folk punk",
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4M3dr9v0QsaLfa8lGXBCxv"
+  },
+  "say jen": {
+    "name": "Say Jen",
+    "genres": []
+  },
+  "andi": {
+    "name": "Andi",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7fEXIS5LgSLbCdzTePqe0V"
+  },
+  "kendal": {
+    "name": "Kendall K",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4IeJn2u7sn8wUz625qM2f1"
+  },
+  "tony price": {
+    "name": "Tony Price",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/13FwYBJi5QZBzMviOfy7wg"
+  },
+  "scary kids scaring kids": {
+    "name": "Scary Kids Scaring Kids",
+    "genres": [
+      "post-hardcore",
+      "screamo",
+      "emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3cdos5vq3wSUR8mEvMiqq9"
+  },
+  "secrets": {
+    "name": "Secrets",
+    "genres": [
+      "post-hardcore",
+      "metalcore",
+      "screamo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1TRVqozKc5Qk1cjwRdWBSl"
+  },
+  "himalayas": {
+    "name": "HIMALAYAS",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/71NBOcJ9lMeXqnbnya1z0x"
+  },
+  "greg grekus": {
+    "name": "Greg Grekus",
+    "genres": []
+  },
+  "stone logan  the sisters of eden": {
+    "name": "Stone Logan & the Sisters of Eden",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1o5Nhw0QVEahMkdPNWw0CI"
+  },
+  "alan onymous": {
+    "name": "Alan Onymous",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6nzeqJpWwbzBRb12gE3Vvp"
+  },
+  "overgrwn": {
+    "name": "Overgrown",
+    "genres": [
+      "post-grunge"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4nhRSSUxbE3wHY1DpWtCg0"
+  },
+  "xerish": {
+    "name": "Xerish",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0OKHAlzEHm6prqEvua9bDd"
+  },
+  "conan obrien": {
+    "name": "Conan O'Brien",
+    "genres": [
+      "hiplife"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3ACP6x9Eb6arb0l2fdpH9z"
+  },
+  "vigodas": {
+    "name": "Vigodas",
+    "genres": []
+  },
+  "black flag max zanelly david rodriguez": {
+    "name": "Black Flag",
+    "genres": [
+      "hardcore punk",
+      "punk",
+      "skate punk",
+      "hardcore",
+      "proto-punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5Mhs3Eu8lU6sRCtRYsmABV"
+  },
+  "greg ginn": {
+    "name": "Greg Ginn And The Royal We",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0Ex9Yxh2BKwcCIxTyzciga"
+  },
+  "dance date with rick dingle": {
+    "name": "Dance Date With Rick Dingle",
+    "genres": []
+  },
+  "my body the hand grenade": {
+    "name": "My Body The Hand Grenade",
+    "genres": []
+  },
+  "kin": {
+    "name": "Kin",
+    "genres": []
+  },
+  "tommorrows taken": {
+    "name": "Tommorrow's Taken",
+    "genres": []
+  },
+  "creepy crawlers": {
+    "name": "The Creepy Crawlers",
+    "genres": [
+      "horror punk",
+      "psychobilly"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1EhOHwDF3CkYu2whQps84L"
+  },
+  "lost glory": {
+    "name": "Lost Glory",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5M8TeZsPBKbjDYdg1Oqq93"
+  },
+  "wayne faler": {
+    "name": "Wayne Faler",
+    "genres": [
+      "jangle pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/24N6R0qaurFs1tPoJRafsI"
+  },
+  "dj jess b": {
+    "name": "DJ Jess",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4nJ0U01BEwwGvlvcg3rpiN"
+  },
+  "audiio curium": {
+    "name": "Audio Curium",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4hgHxhY5UYh4DkgoTjBqfy"
+  },
+  "werewolf on holiday": {
+    "name": "Werewolf On Holiday",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7uegppfulM9L6Ef6Z1AfwR"
+  },
+  "mount saint elias": {
+    "name": "Mount Saint Elias",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4XAxnuIZdQe58J5Q94t4f2"
+  },
+  "magilo": {
+    "name": "Magilo",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5RTl9pdinQ6f3aik16vkC2"
+  },
+  "giass girl": {
+    "name": "Giass Girl",
+    "genres": []
+  },
+  "calling the skies": {
+    "name": "Calling the Skies",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3UF6q2g0kzozMztQKAFzug"
+  },
+  "smiling vagrants": {
+    "name": "Smiling Vagrants",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/69vJitvLcTVS3tseUyj37x"
+  },
+  "halibut head": {
+    "name": "Halibut Head",
+    "genres": [
+      "grindcore",
+      "celtic punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/15bMKGLkkArbXe4ra7ZLO8"
+  },
+  "concrete rivers": {
+    "name": "Concrete Rivers",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/00gotLessbv8XopaROhJ8i"
+  },
+  "repazar": {
+    "name": "Repazar",
+    "genres": []
+  },
+  "lost grrrl found": {
+    "name": "Lost Grrrl Found",
+    "genres": [
+      "riot grrrl"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/55gT3xfTn646USEB4zacVT"
+  },
+  "beauty in death": {
+    "name": "Beauty In Death",
+    "genres": []
+  },
+  "sewn": {
+    "name": "sewn",
+    "genres": [
+      "deathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1BnqM87j0IbuTHKjkzXPEU"
+  },
+  "shed": {
+    "name": "Shed",
+    "genres": []
+  },
+  "smashed teeth": {
+    "name": "Smashed Teeth",
+    "genres": []
+  },
+  "bloodflowers": {
+    "name": "Bloodflowers",
+    "genres": []
+  },
+  "generation idol": {
+    "name": "Generation X",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1inWec2E2UgfzMAhwjgTXe"
+  },
+  "hyaena": {
+    "name": "Hyaena Rabid",
+    "genres": [
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5TrwaXmjTp1RH9B2OP9F6L"
+  },
+  "titan rage": {
+    "name": "Titan Rage",
+    "genres": [
+      "groove metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5sYyc6fwAU3jkMtYOKyKz9"
+  },
+  "flamingo club": {
+    "name": "Flamingo Club",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5q8w8qGQEEVBWfuF24F2iF"
+  },
+  "adhesives": {
+    "name": "Adhesives",
+    "genres": []
+  },
+  "trae crowder": {
+    "name": "Trae Crowder",
+    "genres": [
+      "comedy"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6fnUxvfp4enUbJ4i5lHGcI"
+  },
+  "zombie holocaust": {
+    "name": "Zombie Holocaust",
+    "genres": [
+      "thrash metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/10ICZ5o3hRUKijzao8AQoI"
+  },
+  "lost ehos": {
+    "name": "Lost Ehos",
+    "genres": []
+  },
+  "beast of england": {
+    "name": "The Beast of England",
+    "genres": [
+      "stoner metal",
+      "sludge metal",
+      "drone"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4oKDoNvfaojA1z3zijLWkO"
+  },
+  "guzzard": {
+    "name": "Guzzard",
+    "genres": [
+      "noise rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5N7GuhQwOONLTctCutWVs5"
+  },
+  "slutzville": {
+    "name": "Slutzville",
+    "genres": []
+  },
+  "atomic end": {
+    "name": "Atomic End",
+    "genres": []
+  },
+  "dj calling the skies": {
+    "name": "dj Calling The Skies",
+    "genres": []
+  },
+  "cremello": {
+    "name": "Cremello de la Creme",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/52FaungT67wB1XUajLodiG"
+  },
+  "theresa caputo": {
+    "name": "Theresa Caputo",
+    "genres": []
+  },
+  "host brian posehn": {
+    "name": "Brian Posehn",
+    "genres": [
+      "comedy",
+      "spoken word"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6ETz3zIqiwE31EpbYMS5j1"
+  },
+  "slosh": {
+    "name": "Slosh",
+    "genres": []
+  },
+  "colonic": {
+    "name": "Colonia",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4K4qMKR4bzANnN7V8V8Nob"
+  },
+  "teenage bottle rocket": {
+    "name": "Teenage Bottlerocket",
+    "genres": [
+      "skate punk",
+      "punk",
+      "ska punk",
+      "pop punk",
+      "horror punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0mGyXXKzoR5KAAh4Mkef2W"
+  },
+  "gripin": {
+    "name": "Gripin",
+    "genres": [
+      "turkish pop",
+      "anatolian rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3Z814BstLaKbLqKHXsht8O"
+  },
+  "three dog night": {
+    "name": "Three Dog Night",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4FAEZeJcsYYBkNq2D3KGTV"
+  },
+  "madeline edwards": {
+    "name": "Madeline Edwards",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3eJCIS7ytlYvT3pgReuWWa"
+  },
+  "beat cuntz": {
+    "name": "Beat Cuntz",
+    "genres": []
+  },
+  "earth pig": {
+    "name": "Earth Pig",
+    "genres": []
+  },
+  "toody cole  her band": {
+    "name": "Toody Cole & Her Band",
+    "genres": []
+  },
+  "deseos primitivos": {
+    "name": "Deseos Primitivos",
+    "genres": [
+      "deathrock",
+      "proto-punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5l87lVs4aBkoXEdVWUK45a"
+  },
+  "makin out": {
+    "name": "Makin' Out",
+    "genres": [
+      "riot grrrl"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7u6CqbLZC3v3bzA2dDAYvj"
+  },
+  "s rosa": {
+    "name": "S Rosa",
+    "genres": []
+  },
+  "ooraiser": {
+    "name": "OORALISE",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0iQCqGimbimD6AgeH8QoTI"
+  },
+  "vetiver": {
+    "name": "Vetiver",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7ACSlU8kTcQIbvpwLWze8E"
+  },
+  "nathan salsburg": {
+    "name": "Nathan Salsburg",
+    "genres": [
+      "ambient folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2d4DsLfaKstHsimzDw0LyM"
+  },
+  "toody cole and her band": {
+    "name": "Toody Cole And Her Band",
+    "genres": []
+  },
+  "nature boys": {
+    "name": "Nature Boys",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1XOS5xS5gR7Do9mre0K1Kx"
+  },
+  "erica  ivy": {
+    "name": "Erica & Ivy",
+    "genres": []
+  },
+  "atlanta rhythm section": {
+    "name": "Atlanta Rhythm Section",
+    "genres": [
+      "southern rock",
+      "yacht rock",
+      "country rock",
+      "soft rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0WgyCbru4tXnMsbTmX4mFw"
+  },
+  "pure prairie league": {
+    "name": "Pure Prairie League",
+    "genres": [
+      "southern rock",
+      "country rock",
+      "yacht rock",
+      "soft rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1MXwwmS2JpmsHZhdMeOL2s"
+  },
+  "renaissance orchestra": {
+    "name": "Renaissance Orchestra",
+    "genres": []
+  },
+  "jason paul and the know it alls": {
+    "name": "Jason Paul & the Know It Alls",
+    "genres": [
+      "skate punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6pxmYsCnpfiCFdTHjIdApu"
+  },
+  "grimoires": {
+    "name": "Grimoires",
+    "genres": [
+      "shoegaze"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/238kLAQzveXA5x8Boque8s"
+  },
+  "counterpunch": {
+    "name": "Counterpunch",
+    "genres": [
+      "skate punk",
+      "melodic hardcore",
+      "punk",
+      "ska punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2J7lmTn1daf3CrpwChuZdg"
+  },
+  "gnarl sagan": {
+    "name": "Gnarl Sagan",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/63j7Bkg5TXPHkpDeQsez7M"
+  },
+  "sophia shen": {
+    "name": "Sophia Shen",
+    "genres": []
+  },
+  "onsite laundry": {
+    "name": "Onsite Laundry",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1IgPPyHfdeDSLhEPuzArxM"
+  },
+  "vena cava": {
+    "name": "Vena Cava",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7y4WIUypFjIfAnGtElpGJV"
+  },
+  "sharkpack": {
+    "name": "Sharkpack",
+    "genres": []
+  },
+  "miracle debt": {
+    "name": "Miracle Debt",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/33vvITEcrtCmCH2KQ1vqjm"
+  },
+  "sharkpact": {
+    "name": "Sharkpact",
+    "genres": []
+  },
+  "baby jane": {
+    "name": "Baby Jane",
+    "genres": [
+      "witch house"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3scHMUcB85BflinC8FclbI"
+  },
+  "emo night brooklyn": {
+    "name": "Emo Night Brooklyn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/57Ssjwp93IK7DekBrNHvtQ"
+  },
+  "doublepus alright": {
+    "name": "Doublepus Alright",
+    "genres": []
+  },
+  "desoto reds": {
+    "name": "Desoto Reds",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1Ivt8KXb8EPBys4Nfi2BwM"
+  },
+  "bassments": {
+    "name": "Basement",
+    "genres": [
+      "midwest emo",
+      "shoegaze"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4DUQBYAyOTZotSEdKhaf6c"
+  },
+  "retroactivists": {
+    "name": "Retroactivists",
+    "genres": []
+  },
+  "shred the bay": {
+    "name": "Shred The Bay",
+    "genres": []
+  },
+  "this is my fist": {
+    "name": "This Is My Fist",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3iMu6Xdhv7cuIuRaUFrKKn"
+  },
+  "black fork": {
+    "name": "Black Fork",
+    "genres": [
+      "riot grrrl",
+      "queercore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4RRkKGjD3lYiREtE7GS2Hd"
+  },
+  "tiltwheel": {
+    "name": "Tiltwheel",
+    "genres": [
+      "melodic hardcore",
+      "skate punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/53O8TL9fsg2lKF9ctRIoOd"
+  },
+  "tommy": {
+    "name": "Tommy Richman",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1WaFQSHVGZQJTbf0BdxdNo"
+  },
+  "mj ward and the disciples": {
+    "name": "MJ Ward And The Disciples",
+    "genres": []
+  },
+  "brngrl": {
+    "name": "BRNGRL",
+    "genres": []
+  },
+  "meridian": {
+    "name": "Meridian Brothers",
+    "genres": [
+      "electrocumbia",
+      "chicha"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/08Y6RNx87Eolrcq1aLM6ow"
+  },
+  "decibel": {
+    "name": "Decibel",
+    "genres": [
+      "italian singer-songwriter",
+      "singer-songwriter"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0wSk7M2UXea9whwjDzmK4R"
+  },
+  "lucrecia": {
+    "name": "Lucrecia Dalt",
+    "genres": [
+      "experimental",
+      "electroacoustic",
+      "art pop",
+      "musique concrète",
+      "avant-garde"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4LC4vkseYrSEDd6MjZvOO9"
+  },
+  "24 gore": {
+    "name": "24gore",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4E7Ewr4qN5iToTkQj8RRU1"
+  },
+  "execute the captor": {
+    "name": "Execute The Captor",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4v38OxjPIlajMXjMMFdlzH"
+  },
+  "decades in": {
+    "name": "Decades In",
+    "genres": [
+      "deathcore",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5CNDhBq9iNz63VCqV4lGcH"
+  },
+  "arcade9": {
+    "name": "Arcade 9",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4xgSdy3sNIX2SqgsrF5LwK"
+  },
+  "witchurn": {
+    "name": "WitchUrn",
+    "genres": []
+  },
+  "electraphonic": {
+    "name": "Electraphonic",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/37G3R1Sihrzkwdk5GuslEe"
+  },
+  "live evil": {
+    "name": "Live Evil",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4Xe2NNZwxwmoilZDowxXYv"
+  },
+  "treasures": {
+    "name": "Treasures",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2agJnc3P1AVi7dcB62k32S"
+  },
+  "rymodee  teddy": {
+    "name": "Rymodee & Teddy",
+    "genres": []
+  },
+  "robocop 3": {
+    "name": "DJ ROBOCOP MF",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2j7P1Of6EzzCcHfC7tNzkq"
+  },
+  "four eyes": {
+    "name": "foureyes",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1N2WG7si2PeqFemMgPXoG9"
+  },
+  "rag rage": {
+    "name": "Rag Rage",
+    "genres": []
+  },
+  "black for": {
+    "name": "Black Fortune",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5kEIoxHSPy9qHJqgR2Ng5Z"
+  },
+  "eric and amy nelson": {
+    "name": "Eric And Amy Nelson",
+    "genres": []
+  },
+  "erica and ivy": {
+    "name": "Erica And Ivy",
+    "genres": []
+  },
+  "petite horders": {
+    "name": "Petite Horders",
+    "genres": []
+  },
+  "stgma": {
+    "name": "Stgma",
+    "genres": [
+      "queercore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/37qeclR5rQdebSO7EO7DPX"
+  },
+  "stiff nights": {
+    "name": "STIFF NIGHTS",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7pvFqKzsVf9H2hoDEUgWKN"
+  },
+  "shoddy": {
+    "name": "Shoddy Boi",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2P6znKeE8DYFEuIGEE86vv"
+  },
+  "mascara": {
+    "name": "Mascara",
+    "genres": [
+      "shoegaze"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1mmu7aIqCo989QSVk0lvHm"
+  },
+  "archetype": {
+    "name": "Archetype",
+    "genres": []
+  },
+  "variable star": {
+    "name": "Variable Star",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2iBIuYyls2VisGTy6O9hFs"
+  },
+  "george with his band": {
+    "name": "George With His Band",
+    "genres": []
+  },
+  "casper cove": {
+    "name": "Casper Cove",
+    "genres": []
+  },
+  "bananas": {
+    "name": "Bananas At Large",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4DisyXXBAMK3wDvbSOMB5X"
+  },
+  "sexy": {
+    "name": "Sexy",
+    "genres": []
+  },
+  "songs for mom": {
+    "name": "Songs for Moms",
+    "genres": [
+      "folk punk",
+      "anti-folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0PeiQkAUGDmaptq3nFjR7B"
+  },
+  "onlion flavord rings": {
+    "name": "Onlion Flavord Rings",
+    "genres": []
+  },
+  "addc": {
+    "name": "ADD/C",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4uVjcV7UUCHVVHaovQ2TTC"
+  },
+  "frozen teens": {
+    "name": "Frozen Teens",
+    "genres": [
+      "power pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5XHFAFMPC5PXFeupPi6pFM"
+  },
+  "40oz felony": {
+    "name": "40oz Felony",
+    "genres": []
+  },
+  "meathook  the vital organs": {
+    "name": "Meathook & The Vital Organs",
+    "genres": []
+  },
+  "street justice": {
+    "name": "Street Justice",
+    "genres": [
+      "hardcore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2uG2yqrR4QhW7e3YBmuwQT"
+  },
+  "gunnar": {
+    "name": "Gunnar Latham",
+    "genres": [
+      "texas country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7D4Tp8mNvYMeE6xMDSTlU4"
+  },
+  "hard feelings": {
+    "name": "Hard Feelings",
+    "genres": [
+      "hardcore punk",
+      "hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5ZRKBl3I1V1sxMLuWMzhKk"
+  },
+  "toxic realm": {
+    "name": "Toxic Realm",
+    "genres": []
+  },
+  "paula poundstone": {
+    "name": "Paula Poundstone",
+    "genres": [
+      "comedy"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6wu27s6M7salGNxVihhCmj"
+  },
+  "children of eden": {
+    "name": "Children of Eden",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4LmMQKaZzvr1hid7GwiXcL"
+  },
+  "sons of champlin": {
+    "name": "The Sons Of Champlin",
+    "genres": [
+      "yacht rock",
+      "aor"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3LmdSHbQzMs8ZL0GVGpwXb"
+  },
+  "stevenson ranch davidians": {
+    "name": "The Stevenson Ranch Davidians",
+    "genres": [
+      "neo-psychedelic",
+      "space rock",
+      "psychedelic rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1ny57pdAHAC2BDFiXNHndh"
+  },
+  "shotwell": {
+    "name": "Shotwell",
+    "genres": [
+      "folk punk",
+      "melodic hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2kPKeXSYKl9a2nEcKv9qkm"
+  },
+  "snowball fight": {
+    "name": "Snowball Fight",
+    "genres": []
+  },
+  "whats important": {
+    "name": "What's Important",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/33cg06abzedbRXFlUxrfyq"
+  },
+  "ceranal form": {
+    "name": "Ceranal Form",
+    "genres": []
+  },
+  "snipers nest": {
+    "name": "Sniper's Nest",
+    "genres": [
+      "hardcore punk",
+      "hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3LYuVz0GsDxfdUg9CAPhwa"
+  },
+  "grievace": {
+    "name": "Grievace",
+    "genres": []
+  },
+  "quaaludes": {
+    "name": "The Quaaludes",
+    "genres": [
+      "riot grrrl"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4e8efDm8sZRL6xgd1TR2jN"
+  },
+  "doc  the parasites": {
+    "name": "Doc and the Parasites",
+    "genres": [
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/44e8otq5QJaK0CFonCIFS7"
+  },
+  "george crustanza": {
+    "name": "George Crustanza",
+    "genres": [
+      "hardcore punk",
+      "grindcore",
+      "noise rock",
+      "sludge metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6YOMyDwJvdgthNRDolJUVc"
+  },
+  "degenerate": {
+    "name": "Degenerate",
+    "genres": []
+  },
+  "onewe": {
+    "name": "ONEWE",
+    "genres": [
+      "k-rock",
+      "k-pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4D9foUQxTrsS0w2BeyCD16"
+  },
+  "cyborg octopus": {
+    "name": "Cyborg Octopus",
+    "genres": [
+      "djent",
+      "progressive metal",
+      "death metal",
+      "deathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6iGSl0hxx2ude4AwBCAKZ6"
+  },
+  "fervence": {
+    "name": "Fervence",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0G8I43lOXGqUStNfNPve6q"
+  },
+  "pete swanson": {
+    "name": "Pete Swanson",
+    "genres": [
+      "drone",
+      "noise music",
+      "experimental",
+      "industrial"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/49RnoZxbueTV9IMjpRuwPH"
+  },
+  "neros day at disneyland": {
+    "name": "Nero's Day At Disneyland",
+    "genres": [
+      "breakcore",
+      "speedcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2KHIH3mfq3nZ6LccJ0mfei"
+  },
+  "switch angel": {
+    "name": "Switch Angel",
+    "genres": [
+      "hyperpop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1cEgg3zg0YIwPn8Us2Uxmj"
+  },
+  "self storage": {
+    "name": "Self Storage",
+    "genres": [
+      "liquid funk",
+      "drum and bass"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2PjzHLCdaB1e3w9l2S8jsJ"
+  },
+  "buzzkulick experience": {
+    "name": "Buzzkulick Experience",
+    "genres": []
+  },
+  "demolition crew": {
+    "name": "Demolition Crew",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5CyLesYaKWRX9PfzQ85zqF"
+  },
+  "aries spears": {
+    "name": "Aries Spears",
+    "genres": [
+      "comedy"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5YgEGhZBAKGG9tcBQIDFkc"
+  },
+  "sways": {
+    "name": "The Sways",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0RgOfcMyPmviqRc3KgDmw3"
+  },
+  "abigail rose": {
+    "name": "Abigail Rose",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2CraSvnAIaUnmEaNEVBwYd"
+  },
+  "yeaming and the rumours": {
+    "name": "Yea-Ming and The Rumours",
+    "genres": [
+      "jangle pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2zQWrOeMcK6PeAnDv91OYW"
+  },
+  "telephone numbers": {
+    "name": "The Telephone Numbers",
+    "genres": [
+      "jangle pop",
+      "power pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3xaNA0epeSQTt4ay74JnJ8"
+  },
+  "mia dbruzzi": {
+    "name": "Mama Mia D'bruzzi",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4dALkU5R7dh1eXKmhZCG2c"
+  },
+  "vicki randle": {
+    "name": "Vicki Randle",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3LEet1iHXXYJ6wdxABSbYR"
+  },
+  "moosetrought": {
+    "name": "Moosetrought",
+    "genres": []
+  },
+  "zuri fadul": {
+    "name": "Zuri Fadul",
+    "genres": []
+  },
+  "sgt splendor": {
+    "name": "Sgt. Splendor",
+    "genres": [
+      "modern blues"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1hEnIRqyPrQ0ACvUZZM2Aw"
+  },
+  "dopamine drive": {
+    "name": "Dopamine Drive",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2VxBZ0epgQoA6YhprXNPP0"
+  },
+  "odds  ends": {
+    "name": "Odds & Ends",
+    "genres": []
+  },
+  "end": {
+    "name": "End It",
+    "genres": [
+      "hardcore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5YlX74SFjWauq32aKLwAYn"
+  },
+  "kiwi jr": {
+    "name": "Kiwi jr.",
+    "genres": [
+      "jangle pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4CMdLKWNEoNSLpaJ6QMWYy"
+  },
+  "vincen garcia": {
+    "name": "Vincen García",
+    "genres": [
+      "jazz funk",
+      "jazz fusion"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1E17v2QgyFXkqxsHngr6YD"
+  },
+  "dawnbreaks": {
+    "name": "Dawnbreaks",
+    "genres": []
+  },
+  "tea eater": {
+    "name": "Tea Eater",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3FciIugTOKEY4lxv8bPhxj"
+  },
+  "jasno": {
+    "name": "Jasno Swarez",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/08InWcbGQ8hw2AjPCdDZCu"
+  },
+  "sergeant thunderhoof": {
+    "name": "Sergeant Thunderhoof",
+    "genres": [
+      "stoner rock",
+      "stoner metal",
+      "sludge metal",
+      "space rock",
+      "doom metal",
+      "drone metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2tL8CDdDLV5vIidrprEqsu"
+  },
+  "dustbowl champion": {
+    "name": "DustBowlChampion",
+    "genres": [
+      "darkwave",
+      "post-punk",
+      "cold wave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/151Si9irFNyY0kzsGNFuRc"
+  },
+  "luh kel": {
+    "name": "Luh Kel",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/24CgJHK6T7C5OmUbiLLMjJ"
+  },
+  "protect": {
+    "name": "Protect",
+    "genres": [
+      "underground hip hop",
+      "rage rap"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/14Ah9L7Sei8VOOty0tZrOR"
+  },
+  "midheaven": {
+    "name": "Midheaven",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0tKb2dzEc4GQ5D5WnunuCt"
+  },
+  "jaws of brooklyn": {
+    "name": "The Jaws of Brooklyn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0G8ZAUGVk9uCR2xycfkepP"
+  },
+  "that band frank": {
+    "name": "THAT BAND FRANK",
+    "genres": [
+      "post-punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Af47m3oM3BJNSUA1NvUJR"
+  },
+  "haunt me": {
+    "name": "Haunt Me",
+    "genres": [
+      "darkwave",
+      "post-punk",
+      "cold wave",
+      "gothic rock",
+      "deathrock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0xc6gzkeMKN1R3cAkEKCK6"
+  },
+  "midi memory": {
+    "name": "Midi Memory",
+    "genres": [
+      "darkwave",
+      "post-punk",
+      "cold wave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/67c577KTE235yIneE18N6o"
+  },
+  "insanity": {
+    "name": "Insanity",
+    "genres": []
+  },
+  "enkased": {
+    "name": "Enkased",
+    "genres": [
+      "hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/05HTxnGWGvvIuipmqfDo40"
+  },
+  "self evident truth": {
+    "name": "Self",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5NL0NG8VTzLRtKhqsqm3PD"
+  },
+  "engine": {
+    "name": "Engine Down",
+    "genres": [
+      "post-hardcore",
+      "emo",
+      "screamo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3y2Ft6gr35tMVtH2SKYIac"
+  },
+  "tbone burnett": {
+    "name": "T Bone Burnett",
+    "genres": [
+      "roots rock",
+      "americana"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4zMX9gWf1DKhvsYHUCbBF7"
+  },
+  "stephen colbert": {
+    "name": "Stephen Colbert",
+    "genres": [
+      "christmas"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5oPGKOVPSvNUx3R3Wfbv2y"
+  },
+  "jakob dylan": {
+    "name": "Jakob Dylan",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2b3drQxjyrPpJEef3mNGwc"
+  },
+  "tina fey": {
+    "name": "Tina Fey",
+    "genres": [
+      "proto-punk",
+      "noise rock",
+      "avant-garde"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7yBqBvPP1IoJFKmgmpVfu5"
+  },
+  "ben gibbard": {
+    "name": "Ben Gibbard",
+    "genres": []
+  },
+  "margaret glaspsy": {
+    "name": "Margaret Glaspy",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/13YVfXddjRIUrubItJjadb"
+  },
+  "joe henry": {
+    "name": "Joe Henry",
+    "genres": [
+      "alt country",
+      "americana"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0TeVWuc8Sw05X4Qkl3AA5r"
+  },
+  "marcus king": {
+    "name": "Marcus King",
+    "genres": [
+      "modern blues",
+      "blues rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0FeWKiZSwBRdGzqeCdlH1a"
+  },
+  "nick lowe": {
+    "name": "Nick Lowe",
+    "genres": [
+      "power pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3BqaUtuQmqIHg7B5Bc7fP7"
+  },
+  "taylor momsen": {
+    "name": "Taylor Momsen",
+    "genres": [
+      "christmas"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/31Wr64NZlSHgS0Gz6yoCr5"
+  },
+  "charlie sexton": {
+    "name": "Charlie Sexton",
+    "genres": [
+      "rockabilly"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/132XHXfIbAJi5jQKmH986p"
+  },
+  "rufus wainwright": {
+    "name": "Rufus Wainwright",
+    "genres": [
+      "singer-songwriter"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2PfBzriIMRsCXPDtSy9vg8"
+  },
+  "adrian young": {
+    "name": "Adrian Younge",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4aMeIY7MkJoZg7O91cmDDd"
+  },
+  "miss fortune": {
+    "name": "Miss Fortune",
+    "genres": [
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5kx19W2Z47r0eF76IIRG7l"
+  },
+  "shivberry": {
+    "name": "Shivberry",
+    "genres": []
+  },
+  "va3": {
+    "name": "V.a.3",
+    "genres": []
+  },
+  "url": {
+    "name": "URL",
+    "genres": []
+  },
+  "radio revolt": {
+    "name": "Radio Revolt",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1dJXEYuY2WlkCwsXoH9mrT"
+  },
+  "monty neysmith": {
+    "name": "Monty Neysmith",
+    "genres": [
+      "mexican ska",
+      "rocksteady",
+      "ska",
+      "parang"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/34HYRL2KJsFNpQ4oHzAL7W"
+  },
+  "trojanites": {
+    "name": "THE TROJANITES",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/581ZPoHlxkNaQXuguHfHAo"
+  },
+  "dj marv mack": {
+    "name": "dj Marv Mack",
+    "genres": []
+  },
+  "dj ursa major": {
+    "name": "Ursa Major",
+    "genres": [
+      "jazz funk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1t96Tk4yaINGyLVLVxmmC3"
+  },
+  "dj legio spqr": {
+    "name": "dj Legio Spqr",
+    "genres": []
+  },
+  "dj adam tadese": {
+    "name": "dj Adam Tadese",
+    "genres": []
+  },
+  "dj wake the town radio": {
+    "name": "dj Wake The Town Radio",
+    "genres": []
+  },
+  "abbie gamboa": {
+    "name": "Abbie Gamboa",
+    "genres": [
+      "worship",
+      "christian"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4TJVQinD20ZEoJXSuV6IU5"
+  },
+  "gatta morta": {
+    "name": "Gatta Morta",
+    "genres": [
+      "sludge metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2sgOs9kQ7DRwFWxqQ65rKz"
+  },
+  "mike gordon": {
+    "name": "Mike Gordon",
+    "genres": [
+      "jam band",
+      "newgrass"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2Onb70uN9rRM3VMerSpA37"
+  },
+  "fleshmass": {
+    "name": "Fleshmass",
+    "genres": [
+      "black metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5gtvvqgvqMXHvN36TsrU7F"
+  },
+  "bezaliel": {
+    "name": "Bezaliel",
+    "genres": [
+      "black metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7bF2mDmLB4ZjbXS2MM8PFZ"
+  },
+  "tormentors of christ": {
+    "name": "Tormentors Of Christ",
+    "genres": []
+  },
+  "goat reaper": {
+    "name": "Goat Reaper",
+    "genres": []
+  },
+  "beyond creation": {
+    "name": "Beyond Creation",
+    "genres": [
+      "death metal",
+      "progressive metal",
+      "metal",
+      "melodic death metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3HBOxN9iagI9Ot1kTHpPX8"
+  },
+  "decrepit birth": {
+    "name": "Decrepit Birth",
+    "genres": [
+      "death metal",
+      "metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Nlrw2bbsgaWH2qR3cBxeN"
+  },
+  "vulvodynia": {
+    "name": "Vulvodynia",
+    "genres": [
+      "deathcore",
+      "death metal",
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3Gqp4F4hxnfH2txPKU5J2J"
+  },
+  "empress of": {
+    "name": "Empress Of",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5QuBVnBPEzwYvFrgBbwpmU"
+  },
+  "deloyd elze": {
+    "name": "Deloyd Elze",
+    "genres": [
+      "indie folk",
+      "bedroom pop",
+      "alternative r&b"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/74ERN7iYMRTDYfWz2BspQo"
+  },
+  "sun ra arkestra": {
+    "name": "Sun Ra Arkestra",
+    "genres": [
+      "free jazz",
+      "jazz",
+      "experimental jazz",
+      "avant-garde"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5V5vvh5MgM7vDuPp4lJYkh"
+  },
+  "levitation room": {
+    "name": "levitation room",
+    "genres": [
+      "neo-psychedelic",
+      "psychedelic rock",
+      "surf rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0SVxQVCnJn1BNUMY9ZcRO4"
+  },
+  "bardo": {
+    "name": "Bardo",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5cCzhrP9AEhtApfh14Buns"
+  },
+  "devvy dub": {
+    "name": "Devvy Dub",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4UndKhphjAjPRF7e6j95V0"
+  },
+  "modeselektor": {
+    "name": "Modeselektor",
+    "genres": [
+      "idm"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2jYMYP2SVifgmzNRQJx3SJ"
+  },
+  "grumpy": {
+    "name": "Grumpy",
+    "genres": [
+      "bedroom pop",
+      "alternative r&b",
+      "alternative pop",
+      "indie electronic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/480FcWBc0dlEZc52noh462"
+  },
+  "hot brother": {
+    "name": "hot brother",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6GqlymigjqUYaRkWa1JvkU"
+  },
+  "suzanimal": {
+    "name": "Suzanimal",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1EY59abBEuv8BkeDqQdyEU"
+  },
+  "powerplant": {
+    "name": "Powerplant",
+    "genres": [
+      "egg punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6Uh9lH1RiHWp6z8t2wXZDx"
+  },
+  "faze": {
+    "name": "FaZe Rug",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2fbFQIBtwPt8fttMlDj1HE"
+  },
+  "two lanes": {
+    "name": "TWO LANES",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7mnuMLgvXdCWzyB4sQCG7k"
+  },
+  "big sis": {
+    "name": "BIG SIS",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6BXcNAZ4A4vmgqskvbizeL"
+  },
+  "shermanology": {
+    "name": "Shermanology",
+    "genres": [
+      "tech house"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Siyzg8kWayQfPQsPSl6JI"
+  },
+  "ayo brame experience": {
+    "name": "Ayo Brame Experience",
+    "genres": []
+  },
+  "soothsayer": {
+    "name": "Soothsayer",
+    "genres": []
+  },
+  "low caster": {
+    "name": "Low Caster",
+    "genres": []
+  },
+  "lennon stella": {
+    "name": "Lennon Stella",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot"
+  },
+  "tenebre": {
+    "name": "Tenebrae",
+    "genres": [
+      "choral",
+      "gregorian chant",
+      "renaissance"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0vUnn6Eje2O5yxEj35touD"
+  },
+  "zoe fitzgerald carter  band": {
+    "name": "Zoe FitzGerald Carter",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0mr5NEf7fLXfvfemenA06e"
+  },
+  "pam  jeri show": {
+    "name": "The Pam and Jeri Show",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1bu799YglwCATFWc2daXoP"
+  },
+  "traittrs": {
+    "name": "Traittrs",
+    "genres": []
+  },
+  "kittchenettes": {
+    "name": "Kittchenettes",
+    "genres": []
+  },
+  "adams rib": {
+    "name": "Adam's Rib",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5e4T4Ksf6LCihrQ2r6M6TH"
+  },
+  "destroyer": {
+    "name": "Destroyer",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/22ojy4H4ZVpowC4lRRC8In"
+  },
+  "andrew pitrone": {
+    "name": "Andrew Pitrone",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4ddYkZP3h7yrGQuy3eLJ5z"
+  },
+  "nate porter": {
+    "name": "Nate Porter",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6hlh3mQAHbOdZGjZJ8jAFT"
+  },
+  "cut worms": {
+    "name": "Cut Worms",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2upjmNmngAXZcra9dQRR2l"
+  },
+  "andrea bejar": {
+    "name": "Andrea Bejar",
+    "genres": [
+      "latin folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5l3g6Xp8KQE4prw9hk6rQ8"
+  },
+  "life of agony": {
+    "name": "Life Of Agony",
+    "genres": [
+      "alternative metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4gyzQpfG5YQZJt2jj0IkEl"
+  },
+  "murphys law": {
+    "name": "Murphy's Law",
+    "genres": [
+      "hardcore punk",
+      "hardcore",
+      "punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3EVzblmlRt3zPoB982Gr0G"
+  },
+  "blue  khrysis": {
+    "name": "Blue & Khrysis",
+    "genres": []
+  },
+  "rap ferrira": {
+    "name": "R.A.P. Ferreira",
+    "genres": [
+      "experimental hip hop",
+      "jazz rap",
+      "alternative hip hop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2U1vwQRYQmG7ypKJF1JTEb"
+  },
+  "haile supreme": {
+    "name": "Haile Supreme",
+    "genres": [
+      "retro soul"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4pZU0qHXvstRiBnhhRpY2R"
+  },
+  "bodyimage": {
+    "name": "bodyimage",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7pn8MYeH0VgKGDnYAiS7Pg"
+  },
+  "zohar  adam": {
+    "name": "Zohar & Adam",
+    "genres": [
+      "nu jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3jrqdkncH6CuK39BaLJ9mj"
+  },
+  "pony bambino": {
+    "name": "Pony Bambino",
+    "genres": []
+  },
+  "queer wax museum": {
+    "name": "Queer Wax Museum",
+    "genres": []
+  },
+  "misterrr": {
+    "name": "Misterrr",
+    "genres": []
+  },
+  "last decade": {
+    "name": "The Last Decade",
+    "genres": [
+      "gothic rock",
+      "darkwave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/422K4kR2zndW4df8sEPMIq"
+  },
+  "nu metal jacket": {
+    "name": "Nu Metal Jacket",
+    "genres": []
+  },
+  "homvnkulus": {
+    "name": "homvnkulus",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5V669WcdMyBJ2FtP8Zc8go"
+  },
+  "cognitive dizzonance": {
+    "name": "Cognitive",
+    "genres": [
+      "death metal",
+      "deathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0Hlqz8aUm8vneFH4NFxepf"
+  },
+  "dj apollyon": {
+    "name": "dj Apollyon",
+    "genres": []
+  },
+  "capyac": {
+    "name": "CAPYAC",
+    "genres": [
+      "nu disco"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5QP5fl1l4e9NmKmkMUOTF5"
+  },
+  "stone foxes": {
+    "name": "The Stone Foxes",
+    "genres": [
+      "blues rock",
+      "modern blues"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/40N10exWtaCVUtBMftQn3t"
+  },
+  "meernaa": {
+    "name": "Meernaa",
+    "genres": [
+      "retro soul"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6x8L59xNfuXIM7UfzoSe7g"
+  },
+  "mystery lights": {
+    "name": "The Mystery Lights",
+    "genres": [
+      "neo-psychedelic",
+      "psychedelic rock",
+      "garage rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6AQxkjJQfz7CNjwZ5CTqJX"
+  },
+  "impact": {
+    "name": "iMPACT!",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4pN1ElAY8fbkslGkfcCw12"
+  },
+  "tonito": {
+    "name": "Tonito",
+    "genres": []
+  },
+  "labrats": {
+    "name": "LabRats",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/60ZoixMt6MkxhGJyDNv1tH"
+  },
+  "max amini": {
+    "name": "MAX",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1bqxdqvUtPWZri43cKHac8"
+  },
+  "lambchop with free key choir": {
+    "name": "Lambchop",
+    "genres": [
+      "alt country",
+      "baroque pop",
+      "americana"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2Lhs0asnFQiLuntn3s8p78"
+  },
+  "meg baird": {
+    "name": "Meg Baird",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4NkfNPTsDtbPntbU1pBYVt"
+  },
+  "day after": {
+    "name": "Day After",
+    "genres": []
+  },
+  "bunker club": {
+    "name": "BUNKER CLUB",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6ngUp4lCxiYhBZEM3hwuO9"
+  },
+  "king woman": {
+    "name": "King Woman",
+    "genres": [
+      "doom metal",
+      "sludge metal",
+      "drone metal",
+      "darkwave",
+      "stoner metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4C20AUsp5T2VNHmzSTSzYn"
+  },
+  "acid king": {
+    "name": "Acid King",
+    "genres": [
+      "stoner metal",
+      "sludge metal",
+      "doom metal",
+      "drone metal",
+      "space rock",
+      "acid rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0PK6ewFU4DbFB8Eqr58Sct"
+  },
+  "sungazer": {
+    "name": "Sungazer",
+    "genres": [
+      "jazz fusion",
+      "nu jazz",
+      "math rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1uvnDqn7UvVy6orSq1E2YF"
+  },
+  "button masher": {
+    "name": "Button Masher",
+    "genres": [
+      "nu jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3p0OtpbgE6a46IBMirYCe3"
+  },
+  "sparklemami": {
+    "name": "Sparklmami",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/50NGgQQCV0QLrOefzyuNh0"
+  },
+  "jason lyte": {
+    "name": "Jason Lyte",
+    "genres": []
+  },
+  "terror jr": {
+    "name": "Terror Jr",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5QatamYwvUTOmMHW6WA0AG"
+  },
+  "under the rug": {
+    "name": "Under The Rug",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4cTkErT8j7NvsTEmgPkGT2"
+  },
+  "byland": {
+    "name": "Byland",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5zSPR2YNjfLn5rNQPZiJgC"
+  },
+  "mick turner": {
+    "name": "Mick Turner",
+    "genres": [
+      "ambient folk",
+      "experimental jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/359UWXqr5lah78ffWrQz8f"
+  },
+  "papa m": {
+    "name": "Papa M",
+    "genres": []
+  },
+  "josephine foster": {
+    "name": "Josephine Foster",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1fVyf1LbeIEE4DUT4dZhHL"
+  },
+  "tommy lefroy with al olendar": {
+    "name": "Tommy Lefroy",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5ouJ2bdnaquAtE2wqoCzjE"
+  },
+  "sparro wmith  the resonant rogues": {
+    "name": "Sparro Wmith & The Resonant Rogues",
+    "genres": []
+  },
+  "sticky thistles": {
+    "name": "Sticky Thistles",
+    "genres": []
+  },
+  "particle kid": {
+    "name": "Particle Kid",
+    "genres": [
+      "neo-psychedelic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5dwBB4lz6Gmuo8v7cgaFli"
+  },
+  "kanika moore": {
+    "name": "Kanika Moore",
+    "genres": [
+      "jam band"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7l3wgJeWp7SWHnRG8WQ10V"
+  },
+  "bonny doon": {
+    "name": "Bonny Doon",
+    "genres": [
+      "slowcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0AL8XXRh7fUrHAMLoDv9rn"
+  },
+  "horror show": {
+    "name": "Horror Show",
+    "genres": [
+      "hardcore",
+      "hardcore punk",
+      "melodic hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5l5a9G7aksW55eaOYhm5hJ"
+  },
+  "a conversation with henry rollins": {
+    "name": "Henry Rollins",
+    "genres": [
+      "spoken word",
+      "comedy"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6Jm8KViMNCuYjzrO1hJkcT"
+  },
+  "moth tax": {
+    "name": "Moth Tax",
+    "genres": []
+  },
+  "yasuharu takanashi": {
+    "name": "Yasuharu Takanashi",
+    "genres": [
+      "anime",
+      "soundtrack"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o"
+  },
+  "headless horseman": {
+    "name": "Headless Horseman",
+    "genres": [
+      "industrial",
+      "ebm"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7zB6lIez4mAY66sepHvJBa"
+  },
+  "cervello electtronico": {
+    "name": "Cervello Elettronico",
+    "genres": [
+      "noise music",
+      "industrial",
+      "ebm",
+      "dark ambient",
+      "idm"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4NgjfxPAiQC2Yr93Euwyqs"
+  },
+  "free label": {
+    "name": "The Free Label",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4YOL2g6AwphwsB1dOZZSOr"
+  },
+  "mary droppinz": {
+    "name": "Mary Droppinz",
+    "genres": [
+      "bass music",
+      "uk garage",
+      "dubstep"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4tPVnr7VB15UA9TRsie3cS"
+  },
+  "grayceon": {
+    "name": "Grayceon",
+    "genres": [
+      "progressive metal",
+      "stoner metal",
+      "doom metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6FMByiXYyVWCsnfRz08wO3"
+  },
+  "extermination dismmberment": {
+    "name": "Extermination Dismemberment",
+    "genres": [
+      "death metal",
+      "deathcore",
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2kmN6qYkywddUoh7JIUdZi"
+  },
+  "organectomy": {
+    "name": "Organectomy",
+    "genres": [
+      "death metal",
+      "deathcore",
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6u35vrqf6Lh3EafXoJF6Qs"
+  },
+  "vomit forth": {
+    "name": "Vomit Forth",
+    "genres": [
+      "death metal",
+      "deathcore",
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7FauDKMDbUkCa6SuNfI0GP"
+  },
+  "necroticgorebeast": {
+    "name": "Necroticgorebeast",
+    "genres": [
+      "death metal",
+      "grindcore",
+      "deathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/59sVaiyYl0SgIKoRcETSrx"
+  },
+  "whiskerman": {
+    "name": "Whiskerman",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6TFAeiJq10S8qvN86uS4ta"
+  },
+  "tom relling": {
+    "name": "Tom Relling",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4Ma5png4PdNXWIoyckYt4H"
+  },
+  "trish toledo": {
+    "name": "Trish Toledo",
+    "genres": [
+      "retro soul"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2ZZZ8cXLBRgiH6fiwaA0Ah"
+  },
+  "hr": {
+    "name": "H.R.",
+    "genres": [
+      "hardcore punk",
+      "reggae"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2DFbcMr2AQ18eYV2jORhIW"
+  },
+  "macy gray": {
+    "name": "Macy Gray",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4ylR3zwA0zaapAu94fktwa"
+  },
+  "rebounder": {
+    "name": "Rebounder",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2g2HWripkxzRZDZJ4KTBSB"
+  },
+  "gwenifer raymond": {
+    "name": "Gwenifer Raymond",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2scavaz2jGMWRFULHoe5je"
+  },
+  "beefheart  mcquinn": {
+    "name": "Beefheart & McQuinn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7GQAecG5kM3WixQ9d8dKWT"
+  },
+  "altar de fey": {
+    "name": "Altar De Fey",
+    "genres": [
+      "deathrock",
+      "gothic rock",
+      "post-punk",
+      "darkwave",
+      "cold wave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3IHtj2vrP8vdBfNcG9iLhJ"
+  },
+  "scarlets remains": {
+    "name": "Scarlet's Remains",
+    "genres": [
+      "deathrock",
+      "gothic rock",
+      "post-punk",
+      "darkwave",
+      "horror punk",
+      "cold wave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0dHj7e9CDSgk0VfA9ViTTH"
+  },
+  "in retrograde": {
+    "name": "In Retrograde",
+    "genres": [
+      "deathrock",
+      "cold wave",
+      "gothic rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3IGHuge0W7zZXpygGwIfB2"
+  },
+  "merauder": {
+    "name": "Merauder",
+    "genres": [
+      "hardcore",
+      "groove metal",
+      "hardcore punk",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4tXd1KfFcRxGENurl1B6AZ"
+  },
+  "bvengince": {
+    "name": "BVengince",
+    "genres": []
+  },
+  "form decay": {
+    "name": "Form Decay",
+    "genres": [
+      "grindcore",
+      "hardcore punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3leGEjx3OccQJBEQ3wTfLI"
+  },
+  "mindlock": {
+    "name": "MINDLOCK",
+    "genres": [
+      "grindcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/44lPOWkZCaQ9rxh9DBwCKJ"
+  },
+  "congres the band": {
+    "name": "Congress The Band",
+    "genres": [
+      "jam band"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4LuzeYhmxPW7iKWUXmyb10"
+  },
+  "esg": {
+    "name": "ESG",
+    "genres": [
+      "post-punk",
+      "post-disco"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4EF5vIcCYKMM61oYOG2Tqa"
+  },
+  "hellenistic": {
+    "name": "Hellenistic",
+    "genres": [
+      "thrash metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3apL4UtxQvd53sRyGMvNAv"
+  },
+  "little big": {
+    "name": "Little Big Town",
+    "genres": [
+      "country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3CygdxquGHurS7f9LjNLkv"
+  },
+  "s carey": {
+    "name": "S. Carey",
+    "genres": [
+      "indie folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2LSJrlndCuTpdEluvYHc2E"
+  },
+  "hrishikesh hirway": {
+    "name": "Hrishikesh Hirway",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2nMDfp8TJzahlTJr5Hvetf"
+  },
+  "okonski": {
+    "name": "Okonski",
+    "genres": [
+      "ambient jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0UyhOIzQ8yAuLmVlEw1Lo5"
+  },
+  "dead rever rebels": {
+    "name": "Dead Rever Rebels",
+    "genres": []
+  },
+  "editrix": {
+    "name": "Editrix",
+    "genres": [
+      "bedroom pop",
+      "alternative r&b",
+      "noise rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/114Z5iDTpNa5tbPNSUMCre"
+  },
+  "chris farren": {
+    "name": "Chris Farren",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6wnLSjE93qaj9uf3rVaM3N"
+  },
+  "hey ily": {
+    "name": "Hey, Ily",
+    "genres": [
+      "midwest emo",
+      "math rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/73XtH9MpvvvcUxQxYEAX15"
+  },
+  "bungalow collect": {
+    "name": "Bungalow Collect",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4JR4QR71dWswPhgIEeu8xJ"
+  },
+  "david kushner": {
+    "name": "David Kushner",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/33NVpKoXjItPwUJTMZIOiY"
+  },
+  "mystery science theater 3000 live": {
+    "name": "Mystery Science Theater 3000 Live",
+    "genres": []
+  },
+  "otis mcdonal": {
+    "name": "Otis McDonald",
+    "genres": [
+      "jazz funk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Ps1M3A9ck9G3gbPjllg7T"
+  },
+  "soil": {
+    "name": "Soil",
+    "genres": [
+      "nu metal",
+      "alternative metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4PoYwGOztIrPpBfRIlMSxP"
+  },
+  "handome devil": {
+    "name": "That Handsome Devil",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3MIk8tAIzBQ5iZWmlVLCCT"
+  },
+  "moonwalker": {
+    "name": "Moon Walker",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4Qvflafuw7a0F2E3NonxsA"
+  },
+  "human zoo": {
+    "name": "Human Zoo",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6NMH4cMx2B3u6FhaX6wbK2"
+  },
+  "mya": {
+    "name": "Mya",
+    "genres": []
+  },
+  "of the time": {
+    "name": "Of The Time",
+    "genres": []
+  },
+  "alo": {
+    "name": "ALO",
+    "genres": []
+  },
+  "winyah": {
+    "name": "Winyah",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4iyP4VOGOLzbt2Vxcyu6zG"
+  },
+  "jah mel": {
+    "name": "Jahmel",
+    "genres": [
+      "soca",
+      "riddim"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2xZ9jmjEcSvSBGZXAGnwJc"
+  },
+  "englishman": {
+    "name": "Englishman",
+    "genres": []
+  },
+  "dj young star": {
+    "name": "dj Young Star",
+    "genres": []
+  },
+  "dj irie eyes": {
+    "name": "dj Irie Eyes",
+    "genres": []
+  },
+  "aseethe": {
+    "name": "Aseethe",
+    "genres": [
+      "sludge metal",
+      "drone metal",
+      "doom metal",
+      "stoner metal",
+      "drone"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5x17WOjNcN676z5QXxybkr"
+  },
+  "bathypalegic": {
+    "name": "Bathypalegic",
+    "genres": []
+  },
+  "snail mail": {
+    "name": "Snail Mail",
+    "genres": [
+      "indie"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4QkSD9TRUnMtI8Fq1jXJJe"
+  },
+  "cowboy hunters": {
+    "name": "Cowboy Hunters",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5GSSYBJxAbpSyj2w2vr5Cp"
+  },
+  "pivot gang": {
+    "name": "Pivot Gang",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0kDgxQlVYVecF6MCNWJTYE"
+  },
+  "casualties": {
+    "name": "The Casualties",
+    "genres": [
+      "punk",
+      "hardcore punk",
+      "skate punk",
+      "ska punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5uMNhVG30JzeZ5xtPb1tqR"
+  },
+  "knuckleheadz": {
+    "name": "Knuckleheadz",
+    "genres": [
+      "hardcore punk",
+      "punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2cBv6c6dhNKpc7yamthwTM"
+  },
+  "delicate steve": {
+    "name": "Delicate Steve",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1bNgeTuV3MlkAq64Ybvcq5"
+  },
+  "sam  louise sullivan": {
+    "name": "Sam and Louise Sullivan",
+    "genres": [
+      "indie folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2pI9qPV311bnXUoJHhdtqF"
+  },
+  "lily seabird": {
+    "name": "Lily Seabird",
+    "genres": [
+      "alt country",
+      "indie folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1ZIjaMq0dyU2CZaI6GFxBd"
+  },
+  "james eichman": {
+    "name": "James Eichman",
+    "genres": [
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2N4UnqiFhPpxPRzs0uFEw6"
+  },
+  "yoke lore": {
+    "name": "Yoke Lore",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7FU0xCgmSYQEiBeevUqQ4S"
+  },
+  "caiola": {
+    "name": "Caiola",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2wtnLqsyJndM1rASXsxltV"
+  },
+  "proxima parada": {
+    "name": "Próxima Parada",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/43cM1JWUzdfkZCi7rjkPnz"
+  },
+  "karen y los remedios": {
+    "name": "Karen y Los Remedios",
+    "genres": [
+      "electrocumbia",
+      "cumbia",
+      "cumbia sonidera"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6uSvvhlipeAh7lrqB9VTmv"
+  },
+  "tyr": {
+    "name": "Tyr",
+    "genres": []
+  },
+  "dynazty": {
+    "name": "Dynazty",
+    "genres": [
+      "power metal",
+      "symphonic metal",
+      "metal",
+      "arena rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5deRBvKxJssHVa9n6B7tWV"
+  },
+  "dominum": {
+    "name": "DOMINUM",
+    "genres": [
+      "medieval metal",
+      "power metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Nm9FxM65RZa6EgFV2z8S9"
+  },
+  "edge of paradise": {
+    "name": "Edge Of Paradise",
+    "genres": [
+      "symphonic metal",
+      "industrial metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/45MvWoWLKlKglPHeKiVlJY"
+  },
+  "helen keller plaid": {
+    "name": "Helen Keller Plaid",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0rbpywHtPLK3EZGvXl6gYc"
+  },
+  "night talks": {
+    "name": "Night Talks",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2AtastUSfbudzZmPKQTsvz"
+  },
+  "prxzm": {
+    "name": "PRXZM",
+    "genres": [
+      "future bass"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2uYisEeWBn5hp3e8ObdeUV"
+  },
+  "emily yacina": {
+    "name": "Emily Yacina",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/50oMAfElZgbElx2ktukv47"
+  },
+  "delivery": {
+    "name": "Delivery Boys",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0dyEi3T5QKxUztaM5DYk15"
+  },
+  "victor jones": {
+    "name": "Victor Jones",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3qWUrXaaCWw9NohGOAKCbD"
+  },
+  "rocksteady riot": {
+    "name": "Rocksteady Riot",
+    "genres": []
+  },
+  "spngebath": {
+    "name": "Spngebath",
+    "genres": []
+  },
+  "oscar lindsey": {
+    "name": "Oscar Lindsey",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1RdYQoGzWZyCfHplLYffvB"
+  },
+  "concrete vehicles": {
+    "name": "Concrete Vehicles",
+    "genres": [
+      "noise rock",
+      "art rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1LGlGjoMOdMxYDOGjxZFCP"
+  },
+  "jeffrey lewis and the voltage": {
+    "name": "Jeffrey Lewis",
+    "genres": [
+      "anti-folk",
+      "folk punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2Icsf5D1lAs2EFx6kggg5D"
+  },
+  "all them witches": {
+    "name": "All Them Witches",
+    "genres": [
+      "stoner rock",
+      "stoner metal",
+      "neo-psychedelic",
+      "psychedelic rock",
+      "space rock",
+      "sludge metal",
+      "blues rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/29Wmfm1CojrjQ3aQP0FI65"
+  },
+  "helen": {
+    "name": "Helen 55",
+    "genres": [
+      "nu metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2xtOTeiKnLr7NKpKBwT8oT"
+  },
+  "travis hayes": {
+    "name": "Travis Hayes",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/74fR9NmpJfgmhYCYxh6cq0"
+  },
+  "cory branan": {
+    "name": "Cory Branan",
+    "genres": [
+      "alt country",
+      "anti-folk",
+      "americana"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0uzmoK3E1j2Cvl9XkFs1JR"
+  },
+  "this is lorelei": {
+    "name": "This Is Lorelei",
+    "genres": [
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0GmYGGZZIU8vHbI0bAXZun"
+  },
+  "david j": {
+    "name": "David J",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3PO1jRVb0lsv2140VTXOQo"
+  },
+  "dusty gannon": {
+    "name": "Dusty Gannon and the Agonal Gasps",
+    "genres": [
+      "gothic rock",
+      "deathrock",
+      "darkwave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3uMxsY6gVhuyCpLv4lluwh"
+  },
+  "eartheater": {
+    "name": "Eartheater",
+    "genres": [
+      "art pop",
+      "experimental"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/18ca9d5EU5R1AhVKPR1cm0"
+  },
+  "black violin": {
+    "name": "Black Violin",
+    "genres": [
+      "classical crossover"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4zeHJ3kiJyjYXlIOcG4MA7"
+  },
+  "gyedublay ambolley": {
+    "name": "Gyedu-Blay Ambolley",
+    "genres": [
+      "highlife",
+      "champeta",
+      "afrobeat",
+      "hiplife"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3K7G8Czqv2acbaWlxFfjbj"
+  },
+  "orchestra gold": {
+    "name": "Orchestra Gold",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2rWeNcXXwON5H2xMeiFc6d"
+  },
+  "ash": {
+    "name": "Ash",
+    "genres": []
+  },
+  "melrose avenue": {
+    "name": "Melrose Avenue",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/21VOqis8anMJTRx6GqI13b"
+  },
+  "nate vickers": {
+    "name": "Nate Vickers",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7nafgjvAAKl1GZflgBbBbm"
+  },
+  "bailey spinn": {
+    "name": "Bailey Spinn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/22qEk3r4Gv0yKjscRNjHSB"
+  },
+  "vampp": {
+    "name": "Vampp",
+    "genres": []
+  },
+  "adicts": {
+    "name": "The Adicts",
+    "genres": [
+      "punk",
+      "horror punk",
+      "hardcore punk",
+      "proto-punk",
+      "ska punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5f5B8Zd0xuvmcDin3oK76F"
+  },
+  "mainliers": {
+    "name": "The Mainliners",
+    "genres": [
+      "punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5PQC38zK82E8b7UQ9oNmxx"
+  },
+  "forever kpop": {
+    "name": "Forever K-Pop",
+    "genres": []
+  },
+  "starting line": {
+    "name": "The Starting Line",
+    "genres": [
+      "pop punk",
+      "punk",
+      "emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3E3xrZtBU5ORqcmX78v5YZ"
+  },
+  "cartel": {
+    "name": "Cartel De Santa",
+    "genres": [
+      "mexican hip hop",
+      "latin hip hop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/07PdYoE4jVRF6Ut40GgVSP"
+  },
+  "weatherbox": {
+    "name": "Weatherbox",
+    "genres": [
+      "math rock",
+      "indie punk",
+      "midwest emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/39vm4qt0PqnZrJOoA9FXTD"
+  },
+  "robert lester folsom": {
+    "name": "Robert Lester Folsom",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5uQyXHg4ph7gNlnZHxt9kX"
+  },
+  "yasuaki shimizu  mieko shimizu": {
+    "name": "Yasuaki Shimizu",
+    "genres": [
+      "ambient"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0Q14t6kRnPv4av49Rz5o6e"
+  },
+  "molly santana": {
+    "name": "Molly Santana",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1zEHBw7xQf0drXZagRkciU"
+  },
+  "szn4": {
+    "name": "SZN4",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3aVcen0IJtz6svz8DVlpfc"
+  },
+  "reverend horton heat": {
+    "name": "The Reverend Horton Heat",
+    "genres": [
+      "psychobilly",
+      "rockabilly",
+      "horror punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4byZW0sEv5RUoyQBfv7CPw"
+  },
+  "bosko baker": {
+    "name": "Bosko Baker",
+    "genres": [
+      "ragtime",
+      "folk punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7faooIgWjttWXl4BmNZJyW"
+  },
+  "gorilla biscuits": {
+    "name": "Gorilla Biscuits",
+    "genres": [
+      "hardcore punk",
+      "hardcore",
+      "punk",
+      "skate punk",
+      "melodic hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4dJX4iJ0qbB4gjkeenbK2N"
+  },
+  "terror": {
+    "name": "Terror Reid",
+    "genres": [
+      "horrorcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5No9X0ZejwFDnD1dVllwQA"
+  },
+  "step 2 it": {
+    "name": "Step 2 It",
+    "genres": []
+  },
+  "pete yorn": {
+    "name": "Pete Yorn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5l2EAkfckNPYZbEDbQtEkO"
+  },
+  "todd duda and friends": {
+    "name": "Todd Duda And Friends",
+    "genres": []
+  },
+  "jenifer mckitrick": {
+    "name": "Jenifer McKitrick",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5vTWElzvpTXf0xtGF5K2Dx"
+  },
+  "council hill": {
+    "name": "Council",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3N7z79Am2V9dxOxd8K2HVo"
+  },
+  "letlive": {
+    "name": "letlive.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5ACBALsFxT5Ab3gVe8yyPs"
+  },
+  "jim campilongo trio": {
+    "name": "Jim Campilongo",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0R7w4cJqP8ngw5DPDBDr9k"
+  },
+  "cobrah": {
+    "name": "Cobrah",
+    "genres": [
+      "ballroom vogue",
+      "hyperpop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1AHswQqsDNmu1xaE8KpBne"
+  },
+  "coco": {
+    "name": "Coco",
+    "genres": []
+  },
+  "clair clair": {
+    "name": "Coco & Clair Clair",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5FkMS3KgG0cjiRm250NFTJ"
+  },
+  "aesthetic perfection": {
+    "name": "Aesthetic Perfection",
+    "genres": [
+      "ebm",
+      "industrial",
+      "industrial metal",
+      "darkwave",
+      "industrial rock",
+      "synthpop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1Jgp0YCPHCJx5XD7nlfGVN"
+  },
+  "vera": {
+    "name": "Vera Lynn",
+    "genres": [
+      "adult standards"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2rJkmlVHePMo2gk0InTZRS"
+  },
+  "sequoia": {
+    "name": "SEQUOIA",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6xy23Ef3YAm8R2QvZQwY0A"
+  },
+  "power trip": {
+    "name": "Power Trip",
+    "genres": [
+      "thrash metal",
+      "groove metal",
+      "metal",
+      "speed metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3TmaQHOfq1olDKHtE38zYT"
+  },
+  "nails": {
+    "name": "Nails",
+    "genres": [
+      "grindcore",
+      "mathcore",
+      "hardcore",
+      "hardcore punk",
+      "sludge metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/69a2GzMCkrrTrN9iVmP8Ys"
+  },
+  "200 stab wounds": {
+    "name": "200 Stab Wounds",
+    "genres": [
+      "death metal",
+      "grindcore",
+      "deathcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6DH6xC3RoN7L7sGlJ60LKv"
+  },
+  "steel bearng hand": {
+    "name": "Steel Bearng Hand",
+    "genres": []
+  },
+  "holding absence": {
+    "name": "Holding Absence",
+    "genres": [
+      "metalcore",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2tl280wIokrLjabzrSKTgU"
+  },
+  "ando san": {
+    "name": "Ando San",
+    "genres": [
+      "math rock",
+      "djent"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/77mOlU6tzevO0WDM8zywhH"
+  },
+  "shayfer james": {
+    "name": "Shayfer James",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0PftqT3Gvj1IszkeRLHK9G"
+  },
+  "candi carpenter": {
+    "name": "Candi Carpenter",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1puU6o4S6FqGkdcPoImWVr"
+  },
+  "dancing horses": {
+    "name": "Dancing Horses",
+    "genres": []
+  },
+  "snotty nose rez kids": {
+    "name": "Snotty Nose Rez Kids",
+    "genres": [
+      "native american music"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/16T3el1CEjX49qFA7UT2n5"
+  },
+  "chloe star": {
+    "name": "Chloe Star",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3ZHw3I3ggo9ILmaxntFkMF"
+  },
+  "blxckpunks": {
+    "name": "BLXCKPUNKS",
+    "genres": [
+      "trap metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7dRay78y8e4zBWHpsD4jW8"
+  },
+  "korpiklaani": {
+    "name": "Korpiklaani",
+    "genres": [
+      "folk metal",
+      "power metal",
+      "medieval metal",
+      "metal",
+      "folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/521Yl3LUvD7G9dMRO4fpCy"
+  },
+  "trollfest": {
+    "name": "Trollfest",
+    "genres": [
+      "folk metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2GkRxQ8FEGrWxU8BjZKfmh"
+  },
+  "nine treasures": {
+    "name": "Nine Treasures",
+    "genres": [
+      "folk metal",
+      "chinese rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2ipMoKk1ZQMUlzPIOWbuTp"
+  },
+  "mayday parade": {
+    "name": "Mayday Parade",
+    "genres": [
+      "pop punk",
+      "emo",
+      "punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3WfJ1OtrWI7RViX9DMyEGy"
+  },
+  "arms length": {
+    "name": "Arm's Length",
+    "genres": [
+      "midwest emo",
+      "pop punk",
+      "emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1KXSj6uiC8Wtl2wCckVmAD"
+  },
+  "taylor acorn": {
+    "name": "Taylor Acorn",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1A0WloDoRE88uUwo3wensY"
+  },
+  "kaitlin butts": {
+    "name": "Kaitlin Butts",
+    "genres": [
+      "red dirt",
+      "texas country",
+      "country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6QmSTo72BYMATkQVOV1axD"
+  },
+  "mishnrz": {
+    "name": "MiSHNRZ",
+    "genres": [
+      "latin indie",
+      "latin r&b"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3tbJ4v64S8EcwVSkoFIwvl"
+  },
+  "otep": {
+    "name": "Otep",
+    "genres": [
+      "nu metal",
+      "rap metal",
+      "metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6iswhpc2w6na3lS1vehFXF"
+  },
+  "phoenix within": {
+    "name": "The Phoenix Within",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/7wXJEl3LEmlnllHq3VSlA2"
+  },
+  "couch": {
+    "name": "Couch",
+    "genres": [
+      "pop soul",
+      "jazz pop",
+      "funk pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/3nYyLjhw4mYzYfJePsCJYJ"
+  },
+  "bailen": {
+    "name": "BAILEN",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3sYoUB7tAeXO7sOAB8eaII"
+  },
+  "absolutely": {
+    "name": "Absolutely",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4ellgkPyhbJetngXmHX5Zh"
+  },
+  "noah noah": {
+    "name": "NOAH NOAH",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3GjqUGmYZaIWH8LzIKtdxb"
+  },
+  "shadow of intent": {
+    "name": "Shadow of Intent",
+    "genres": [
+      "deathcore",
+      "death metal",
+      "metal",
+      "metalcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/76xrrejizyQpKukBIhnf3D"
+  },
+  "archspire": {
+    "name": "Archspire",
+    "genres": [
+      "death metal",
+      "deathcore",
+      "metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7F9ZL4TJNr8AoU0UUQX8ih"
+  },
+  "disembodied tyrant": {
+    "name": "Disembodied Tyrant",
+    "genres": [
+      "deathcore",
+      "death metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6Mik5bw5uqwmpwjvc5PGYk"
+  },
+  "enterprise earth": {
+    "name": "Enterprise Earth",
+    "genres": [
+      "deathcore",
+      "death metal",
+      "metalcore",
+      "metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1l3cAmALCtGbjWGVtRwhoh"
+  },
+  "spencer sutherland": {
+    "name": "Spencer Sutherland",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6mjz3NMhNE5SK7GsbJIg6C"
+  },
+  "pink talking fish": {
+    "name": "Pink Talking Fish",
+    "genres": []
+  },
+  "longest johns": {
+    "name": "The Longest Johns",
+    "genres": [
+      "sea shanties",
+      "folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5k979N1TnPncUyqlXlaRSv"
+  },
+  "jacob banks": {
+    "name": "Jacob Banks",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0AepkoQhYvkjEzzwIcGxdV"
+  },
+  "madness": {
+    "name": "Madness",
+    "genres": [
+      "ska"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4AYkFtEBnNnGuoo8HaHErd"
+  },
+  "def leppard": {
+    "name": "Def Leppard",
+    "genres": [
+      "glam metal",
+      "glam rock",
+      "classic rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6H1RjVyNruCmrBEWRbD0VZ"
+  },
+  "heathen axe": {
+    "name": "HEATHEN AXE",
+    "genres": [
+      "noise rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7MKbIw1y2oWZL2Q7BQuiUr"
+  },
+  "saint levant": {
+    "name": "Saint Levant",
+    "genres": [
+      "arabic hip hop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5ZZsFnpO7frU8h5xH1wtjT"
+  },
+  "magic giant": {
+    "name": "MAGIC GIANT",
+    "genres": [
+      "folk pop"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7eaa5bidliPI0djFYv166f"
+  },
+  "rosama": {
+    "name": "Rosama",
+    "genres": []
+  },
+  "yung hood": {
+    "name": "Yung Hood",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/3OTNDa1tTW4HSiGfxZuJkI"
+  },
+  "chuwi": {
+    "name": "Chuwi",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6wF1Cz760dpdbX9RJIDpQW"
+  },
+  "seven spires": {
+    "name": "Seven Spires",
+    "genres": [
+      "symphonic metal",
+      "power metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2lP1T5oI2BjkLq9axMhG2o"
+  },
+  "aether realm": {
+    "name": "Æther Realm",
+    "genres": [
+      "melodic death metal",
+      "folk metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0zDqgJmDuaocA7TMvJX1d1"
+  },
+  "lords of the trident": {
+    "name": "Lords of the Trident",
+    "genres": [
+      "power metal",
+      "japanese vgm",
+      "symphonic metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1C11hnl3RZ7hadyMv5g5gm"
+  },
+  "diamantide": {
+    "name": "Diamantide",
+    "genres": [
+      "progressive metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5IKVFSFSBaU9GOa7WyZCB7"
+  },
+  "clem snide": {
+    "name": "Clem Snide",
+    "genres": [
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6BV1QOFqWihVnBllS5naPh"
+  },
+  "heligoats": {
+    "name": "The Heligoats",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/5kB1bWhUVqRmZPDMHyYFYz"
+  },
+  "wailers": {
+    "name": "The Wailers",
+    "genres": [
+      "reggae",
+      "roots reggae",
+      "ska",
+      "rocksteady",
+      "ragga"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6uSKeCyQEhvPC2NODgiqFE"
+  },
+  "elbow": {
+    "name": "Elbow",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0TJB3EE2efClsYIDQ8V2Jk"
+  },
+  "hurray for the riff raff": {
+    "name": "Hurray For The Riff Raff",
+    "genres": [
+      "americana",
+      "alt country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2xLEV2jDreAOcpJXFNoXyt"
+  },
+  "felice brothers": {
+    "name": "The Felice Brothers",
+    "genres": [
+      "americana",
+      "alt country",
+      "southern gothic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4Ajgo7nAsTzjSFymIfBjZ1"
+  },
+  "free throw": {
+    "name": "Free Throw",
+    "genres": [
+      "midwest emo",
+      "math rock",
+      "emo",
+      "pop punk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/49b68DLRK5eCbtJf7Xx4Cc"
+  },
+  "wayside": {
+    "name": "Wayside",
+    "genres": [
+      "shoegaze"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/30dxyV2Ax6tiLYdaIFmm2x"
+  },
+  "bike routes": {
+    "name": "Bike Routes",
+    "genres": [
+      "midwest emo"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0sBN7TbbFmFYH29xxa6VGA"
+  },
+  "marc scibilia": {
+    "name": "Marc Scibilia",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4CHiVarfTsFhkFOk5vHS77"
+  },
+  "amy grant": {
+    "name": "Amy Grant",
+    "genres": [
+      "christmas",
+      "ccm",
+      "christian"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/72Nhcx7prNk2ZCxhx0Y5es"
+  },
+  "carpenter brut": {
+    "name": "Carpenter Brut",
+    "genres": [
+      "synthwave",
+      "darkwave"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/1l2oLiukA9i5jEtIyNWIEP"
+  },
+  "drab majesty": {
+    "name": "Drab Majesty",
+    "genres": [
+      "darkwave",
+      "cold wave",
+      "post-punk",
+      "gothic rock",
+      "deathrock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2CSEKlTT9empsZ8vZWsrKO"
+  },
+  "lions at the gate": {
+    "name": "Lions At The Gate",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/2w31BeEjUAUda4Qya5wtil"
+  },
+  "magdalene rose aa 3680 630pm": {
+    "name": "Magdalene Rose a/a $36.80 6:30pm",
+    "genres": []
+  },
+  "third eye blind": {
+    "name": "Third Eye Blind",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6TcnmlCSxihzWOQJ8k0rNS"
+  },
+  "mary chapin carpenter": {
+    "name": "Mary Chapin Carpenter",
+    "genres": [
+      "classic country",
+      "country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/0qAmeOULjwn04k6jMMeDyr"
+  },
+  "yo la tengo": {
+    "name": "Yo La Tengo",
+    "genres": [
+      "dream pop",
+      "slowcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5hAhrnb0Ch4ODwWu4tsbpi"
+  },
+  "uncle strut": {
+    "name": "Uncle Strut",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/6laNc8Rd1uBO9Coxv0EZez"
+  },
+  "creed": {
+    "name": "Creed",
+    "genres": [
+      "post-grunge"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/43sZBwHjahUvgbx1WNIkIz"
+  },
+  "shinedown": {
+    "name": "Shinedown",
+    "genres": [
+      "post-grunge",
+      "alternative metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/70BYFdaZbEKbeauJ670ysI"
+  },
+  "tim montana": {
+    "name": "Tim Montana",
+    "genres": [
+      "country rock",
+      "southern rock",
+      "outlaw country"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/5RM955coCWa6UkFtlMapwC"
+  },
+  "dj rock feed": {
+    "name": "dj Rock Feed",
+    "genres": []
+  },
+  "boogie belgique": {
+    "name": "Boogie Belgique",
+    "genres": [
+      "electro swing",
+      "trip hop",
+      "nu jazz"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4TIrC99WSg0tOtBCGDjMRY"
+  },
+  "vlad holiday": {
+    "name": "Vlad Holiday",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/4kzBapiIVMxwhJLsTm28Gc"
+  },
+  "marsh": {
+    "name": "Marsh",
+    "genres": []
+  },
+  "mosswood meltdown": {
+    "name": "Mosswood Meltdown",
+    "genres": []
+  },
+  "lizzy mcalpine": {
+    "name": "Lizzy McAlpine",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/1GmsPCcpKgF9OhlNXjOsbS"
+  },
+  "searows": {
+    "name": "Searows",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/0nugNBwdWaptgIAsEtx1It"
+  },
+  "post animal": {
+    "name": "Post Animal",
+    "genres": [
+      "neo-psychedelic",
+      "psychedelic rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4iaDWP59Z3e62DW7YWDbIE"
+  },
+  "durand jones  the indications": {
+    "name": "Durand Jones & The Indications",
+    "genres": [
+      "retro soul"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6TVVIyd0fsRDGg6WzHKyTP"
+  },
+  "teskey brothers": {
+    "name": "The Teskey Brothers",
+    "genres": [
+      "retro soul",
+      "soul blues",
+      "blues"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/2nTjd2lNo1GVEfXM3bCnsh"
+  },
+  "steph strings": {
+    "name": "Steph Strings",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/39qxIdIb1R6se4J3X6nRPB"
+  },
+  "hum": {
+    "name": "Hum",
+    "genres": [
+      "shoegaze",
+      "space rock",
+      "post-hardcore"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/6sM2JCBjZprP7JLMTZZSxX"
+  },
+  "life and times": {
+    "name": "The Life And Times",
+    "genres": [
+      "space rock"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/7r9Mv6R4XgZLnCnbsMnhBX"
+  },
+  "spotlights": {
+    "name": "Spotlights",
+    "genres": [
+      "sludge metal",
+      "shoegaze",
+      "post-rock",
+      "space rock",
+      "doom metal",
+      "drone metal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/artist/4gTFseNIUKC5dbk6tRps6H"
+  },
+  "ben folds five": {
+    "name": "Ben Folds Five",
+    "genres": [],
+    "spotifyUrl": "https://open.spotify.com/artist/44gRHbEm4Uqa0ykW0rDTNk"
   }
 }

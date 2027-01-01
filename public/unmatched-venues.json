@@ -5,8 +5,8 @@
     "city": null,
     "address": "1 Old Rancheria Road",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 7
+    "seen": "2027-01-01",
+    "count": 10
   },
   {
     "scrapedName": "Mabuhauy Gardens, S.F.",
@@ -23,8 +23,8 @@
     "city": "San Francisco",
     "address": "24 7th Street",
     "extra": "",
-    "seen": "2026-11-01",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 3
   },
   {
     "scrapedName": "Hotel Utan, S.F.",
@@ -32,8 +32,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 7
+    "seen": "2027-01-01",
+    "count": 10
   },
   {
     "scrapedName": "Boom Boom Room, S.F.",
@@ -59,8 +59,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 4
+    "seen": "2027-01-01",
+    "count": 7
   },
   {
     "scrapedName": "Fox Theater, 2215 Broadwa, Redwood City",
@@ -77,8 +77,8 @@
     "city": "Vallejo",
     "address": "342 Georgia Street",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 4
+    "seen": "2027-01-01",
+    "count": 7
   },
   {
     "scrapedName": "Ivy Room, Albanyu",
@@ -86,8 +86,8 @@
     "city": null,
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 6
+    "seen": "2027-01-01",
+    "count": 10
   },
   {
     "scrapedName": "9 Lives, Oakland",
@@ -104,8 +104,8 @@
     "city": "Oakland",
     "address": "2323 Broadway",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 2
+    "seen": "2027-01-01",
+    "count": 3
   },
   {
     "scrapedName": "California Ballroom, 1736 Franklin St., Oakland",
@@ -113,8 +113,8 @@
     "city": "Oakland",
     "address": "1736 Franklin St.",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 5
+    "seen": "2027-01-01",
+    "count": 10
   },
   {
     "scrapedName": "Ritz, San Josea",
@@ -122,8 +122,8 @@
     "city": null,
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 3
+    "seen": "2027-01-01",
+    "count": 11
   },
   {
     "scrapedName": "276 Golden Gate Avenue, S.F.",
@@ -131,8 +131,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 7
   },
   {
     "scrapedName": "Sakura, 336 12th Street, Oakland",
@@ -140,8 +140,8 @@
     "city": "Oakland",
     "address": "336 12th Street",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 3
   },
   {
     "scrapedName": "Back Water Arts, 681 Quinn Ave., San Jose",
@@ -149,8 +149,8 @@
     "city": "San Jose",
     "address": "681 Quinn Ave.",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 2
+    "seen": "2027-01-01",
+    "count": 4
   },
   {
     "scrapedName": "Taraval Castle, S.F.",
@@ -158,8 +158,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 3
   },
   {
     "scrapedName": "5861 San Pablo Ave, Oakland",
@@ -167,8 +167,8 @@
     "city": "Oakland",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 4
   },
   {
     "scrapedName": "the",
@@ -194,8 +194,8 @@
     "city": "Fairfield",
     "address": "1042 Van Burren Street",
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 3
+    "seen": "2027-01-01",
+    "count": 8
   },
   {
     "scrapedName": "111 Minna Gallery, 111 Minna, S.F.",
@@ -212,8 +212,8 @@
     "city": "San Francisco",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 2
   },
   {
     "scrapedName": "Cow Palace, Daly City",
@@ -221,8 +221,8 @@
     "city": null,
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 2
   },
   {
     "scrapedName": "Kuumbwa, Santa Cruz",
@@ -230,8 +230,8 @@
     "city": "Santa Cruz",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
-    "count": 1
+    "seen": "2027-01-01",
+    "count": 2
   },
   {
     "scrapedName": "49's Stadium, Santa Clara",
@@ -239,7 +239,70 @@
     "city": "Santa Clara",
     "address": null,
     "extra": "",
-    "seen": "2026-12-02",
+    "seen": "2027-01-01",
+    "count": 2
+  },
+  {
+    "scrapedName": "Everyday Skate Shop, 10 Geary St, S.F.",
+    "venueName": "Everyday Skate Shop, 10 Geary St",
+    "city": "San Francisco",
+    "address": "10 Geary St",
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 2
+  },
+  {
+    "scrapedName": "Yoshi's, Oakland",
+    "venueName": "Yoshi's",
+    "city": "Oakland",
+    "address": null,
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 3
+  },
+  {
+    "scrapedName": "Catalyst Upstairs, Santa Cruz",
+    "venueName": "Catalyst Upstairs",
+    "city": "Santa Cruz",
+    "address": null,
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 5
+  },
+  {
+    "scrapedName": "Black Needle Tattoo, 342 Park Terrace, Oakland",
+    "venueName": "Black Needle Tattoo, 342 Park Terrace",
+    "city": "Oakland",
+    "address": "342 Park Terrace",
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 1
+  },
+  {
+    "scrapedName": "Killowatt, S.F.",
+    "venueName": "Killowatt",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 1
+  },
+  {
+    "scrapedName": "Public Works, S.F.",
+    "venueName": "Public Works",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2027-01-01",
+    "count": 1
+  },
+  {
+    "scrapedName": "Brick and Morar, S.F.",
+    "venueName": "Brick and Morar",
+    "city": "San Francisco",
+    "address": null,
+    "extra": "",
+    "seen": "2027-01-01",
     "count": 1
   }
 ]
